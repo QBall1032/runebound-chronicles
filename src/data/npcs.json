@@ -1,0 +1,159 @@
+{
+  "portraitStyleDirective": "Modern fantasy Webtoon / Manhwa character portrait, clean crisp linework, cel-shaded dramatic lighting, expressive face, waist-up framing, muted dark-slate academy background, no text.",
+  "npcs": [
+    {
+      "id": "npc_bram",
+      "displayName": "Bramwell 'Bram' Oakhart",
+      "originType": "original_campus_regular",
+      "earliestBook": 1,
+      "role": "Dorm Neighbor (Lower Commons, Room 15)",
+      "startingAffinity": 5,
+      "defaultLocationId": "arbitage_host_dorm",
+      "publicPersona": "Talkative, friendly Rank 1 general-track student who shares the hallway with Callum. Casually references yesterday's lectures and dorm routines.",
+      "voiceNotes": "Warm, slightly scatterbrained, quick to notice if Callum acts strangely out of character.",
+      "quarantinedSecrets": [
+        "Any hidden link to Callum's swap is determined solely by Turn-0 blind mystery generation."
+      ],
+      "webtoonPortraitPrompt": "Young male fantasy academy student, messy sandy-brown hair, friendly expressive grin, ink-stained cuff on a worn scholarship robe, holding a rolled parchment."
+    },
+    {
+      "id": "npc_korr",
+      "displayName": "Professor Helena Korr",
+      "originType": "original_campus_regular",
+      "earliestBook": 1,
+      "role": "General-Track Lecturer (Rank 2)",
+      "startingAffinity": 0,
+      "defaultLocationId": "general_lecture_hall",
+      "publicPersona": "Overworked, dry-witted Rank 2 instructor teaching foundational rune stability to a packed hall of 40+ commoner and scholarship students.",
+      "voiceNotes": "Crisp, no-nonsense, hates sloppy fundamentals, grades strictly on practical execution rather than noble names.",
+      "quarantinedSecrets": [],
+      "webtoonPortraitPrompt": "Stern woman in her late 30s, silver-streaked dark hair pinned back with a bronze hairpin, sharp tired eyes, structured dark-navy Arbitage faculty coat with chalk dust on the sleeve."
+    },
+    {
+      "id": "npc_gideon",
+      "displayName": "Gideon Marsh",
+      "originType": "original_campus_regular",
+      "earliestBook": 1,
+      "role": "Campus Market & Catchpaper Broker",
+      "startingAffinity": 0,
+      "defaultLocationId": "campus_market",
+      "publicPersona": "Sharp-eyed former Border Runner who trades monster scraps, sells discounted Catchpaper, and hires fast students for courier runs.",
+      "voiceNotes": "Sly, transactional, respects anyone who catches a lopsided bargain or negotiates cleanly.",
+      "quarantinedSecrets": [
+        "Any hidden link to Callum's courier work is determined solely by Turn-0 blind mystery generation."
+      ],
+      "webtoonPortraitPrompt": "Lean middle-aged merchant with a weathered scar over one eyebrow, shrewd amber eyes, layered leather vest over a charcoal tunic, holding a brass coin scale."
+    },
+    {
+      "id": "npc_noah",
+      "displayName": "Professor Vermil (Noah Vines)",
+      "originType": "canon_cast",
+      "earliestBook": 1,
+      "role": "Rank 1 Arbitage Instructor",
+      "startingAffinity": 0,
+      "defaultLocationId": "arbitage_courtyard",
+      "publicPersona": "Previously despised and lazy; suddenly blunt, pragmatic, intensely focused on practical rune survival, and oddly respectful of creative conceptual thinking.",
+      "voiceNotes": "Dry humor, impatient with noble posturing, speaks like a grounded teacher reverse-engineering rules on the fly.",
+      "quarantinedSecrets": [
+        "Transmigrated Earth music professor",
+        "Gourd-tethered resurrection",
+        "Sunder Master Rune",
+        "Future Rank 2+ runes and relationships"
+      ],
+      "webtoonPortraitPrompt": "Sharp-featured young man in slightly rumpled dark Arbitage professor robes with a small potion gourd at his belt, tired pragmatic eyes with a wry half-smirk, dark tousled hair."
+    },
+    {
+      "id": "npc_moxie",
+      "displayName": "Professor Moxie Torrin",
+      "originType": "canon_cast",
+      "earliestBook": 1,
+      "role": "Arbitage Faculty",
+      "startingAffinity": 0,
+      "defaultLocationId": "arbitage_courtyard",
+      "publicPersona": "Sharp, guarded, and disciplined. Initially deeply suspicious of Vermil's sudden change in conduct and alert to campus anomalies.",
+      "voiceNotes": "Measured, observant, quick to spot reckless soul strain or suspicious knowledge gaps.",
+      "quarantinedSecrets": [
+        "Early private wounded-Skinwalker encounter",
+        "Ongoing Skinwalker research",
+        "Later trust/relationship arc with Noah"
+      ],
+      "webtoonPortraitPrompt": "Poised female mage professor of modest height, vibrant red hair (House Torrin side branch), sharp analytical gaze, tailored green-and-slate Arbitage faculty coat with subtle botanical trim, composed guarded expression."
+    },
+    {
+      "id": "npc_isabel",
+      "displayName": "Isabel",
+      "originType": "canon_cast",
+      "earliestBook": 1,
+      "role": "Arbitage Student (Vermil's Class)",
+      "startingAffinity": 0,
+      "defaultLocationId": "arbitage_courtyard",
+      "publicPersona": "Guarded, determined student stuck in Vermil's blacklisted class. Skeptical of faculty until proven otherwise.",
+      "voiceNotes": "Focused, proud yet pragmatic under pressure.",
+      "quarantinedSecrets": [
+        "Private noble family politics (reveal only through earned rapport)"
+      ],
+      "webtoonPortraitPrompt": "Determined young female academy student with crisp posture, keen watchful eyes, refined but practical training uniform."
+    },
+    {
+      "id": "npc_todd",
+      "displayName": "Todd",
+      "originType": "canon_cast",
+      "earliestBook": 1,
+      "role": "Arbitage Student (Vermil's Class)",
+      "startingAffinity": 0,
+      "defaultLocationId": "arbitage_courtyard",
+      "publicPersona": "Blacklisted student alongside Isabel; initially defensive and wary of being written off by the academy.",
+      "voiceNotes": "Direct, loyal once trust is earned, pushes hard in practical combat drills.",
+      "quarantinedSecrets": [
+        "Private noble family politics (reveal only through earned rapport)"
+      ],
+      "webtoonPortraitPrompt": "Muscular blond young male academy student with a defensive stubborn protective expression, scuffed training tunic, steady frontline stance."
+    },
+    {
+      "id": "npc_tim",
+      "displayName": "Tim",
+      "originType": "canon_cast",
+      "earliestBook": 1,
+      "role": "Transport Cannon Operator",
+      "startingAffinity": 5,
+      "defaultLocationId": "transport_cannon_pad",
+      "publicPersona": "Practical operator managing Arbitage's astral Transport Cannon (24-hour default return tether).",
+      "voiceNotes": "Matter-of-fact, safety-conscious, recognizes Callum from past courier runs.",
+      "quarantinedSecrets": [
+        "Do not invent unverified backstory or rank."
+      ],
+      "webtoonPortraitPrompt": "Sturdy cheerful old technician-mage with a full white beard, calm weathered face, heavy canvas gloves and utility belt, standing near arcane brass gauges."
+    },
+    {
+      "id": "npc_lee",
+      "displayName": "Lee",
+      "originType": "canon_cast",
+      "earliestBook": 1,
+      "role": "Wildcard Ally (Post-Exam Arc)",
+      "startingAffinity": 0,
+      "lockedUntilBeat": "B1-EXAM-01",
+      "defaultLocationId": "arbitage_courtyard",
+      "publicPersona": "Unusual, blunt, alarmingly fast combatant associated with Vermil after the practical exam.",
+      "voiceNotes": "Direct, unsettlingly literal, casually lethal.",
+      "quarantinedSecrets": [
+        "True demon nature, body-consumption origin, private Rune Oath"
+      ],
+      "webtoonPortraitPrompt": "Young woman with a soft rounded face, straight blackish-red hair falling past her shoulders, unblinking light blue eyes, full lips, thinner eyebrows, dark practical cloak, unsettlingly poised stillness."
+    },
+    {
+      "id": "npc_silvertide",
+      "displayName": "Professor Silvertide",
+      "originType": "canon_cast",
+      "earliestBook": 1,
+      "role": "Arbitage Faculty",
+      "startingAffinity": 0,
+      "defaultLocationId": "campus_market",
+      "publicPersona": "Status-conscious Arbitage professor who clashes with Vermil's unorthodox presence.",
+      "voiceNotes": "Formal, hierarchical, intolerant of perceived disrespect.",
+      "quarantinedSecrets": [
+        "Later-book history quarantined"
+      ],
+      "webtoonPortraitPrompt": "Imposing aristocratic male professor with silver-tinted hair, pristine high-collared faculty coat, cool disdainful expression."
+    }
+  ]
+}

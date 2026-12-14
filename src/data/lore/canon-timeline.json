@@ -1,0 +1,321 @@
+{
+  "series": "Return of the Runebound Professor",
+  "author": "Actus",
+  "publishedBooksCount": 10,
+  "upcomingBooks": [
+    {
+      "book": 11,
+      "expectedRelease": "May 2027",
+      "status": "announced_unreleased"
+    }
+  ],
+  "spoilerFirewallRule": "Every beat carries earliestBook (1-10) and strictly separates publicVisibility from gmSecrets. Early-book campaigns must never expose beats where earliestBook > currentBook or leak gmSecrets.",
+  "books": [
+    {
+      "book": 1,
+      "title": "Return of the Runebound Professor",
+      "publishedYear": 2024,
+      "arcSummaryPublic": "Disgraced Rank 1 Arbitage instructor Magus Vermil returns strangely changed, trains blacklisted students for the survival exam, and later departs campus amid faculty inquiries.",
+      "arcSummaryGm": "Earth music teacher Noah Vines transmigrates into poisoned Vermil Linwick's body with Sunder and gourd-bound resurrection, teaches Isabel and Todd, recruits disguised demon Lee, defeats the Hellreaver Ape for Combustion, ascends to Rank 2 (Pyroclastic Resonance), and departs toward the Linwick Estate."
+    },
+    {
+      "book": 2,
+      "title": "Return of the Runebound Professor 2",
+      "publishedYear": 2024,
+      "arcSummaryPublic": "Vermil Linwick travels to the Linwick Estate while noble politics and student exam rivalries escalate across the Arbalest Empire.",
+      "arcSummaryGm": "Noah bluffs Father (pretending to be the demon Vermil was sent to die summoning), uncovers why Isabel and Todd's families were blacklisted, steals the sentient hungry Linwick Grimoire, and endures the rigged Survival Exam while Azel stirs inside his soul."
+    },
+    {
+      "book": 3,
+      "title": "Return of the Runebound Professor 3",
+      "publishedYear": 2024,
+      "arcSummaryPublic": "Following the Survival Exam, Arbitage enters summer break as House Torrin internal tensions erupt and Magus Evergreen dies.",
+      "arcSummaryGm": "Azel regains mortal form; agents of Renewal and Decras close in searching for Sunder; Noah uses Mind Meld potions to help rework allies' runes; the group visits Moxie's family (House Torrin) and engineers Magus Evergreen's assassination."
+    },
+    {
+      "book": 4,
+      "title": "Return of the Runebound Professor 4",
+      "publishedYear": 2024,
+      "arcSummaryPublic": "Linwick Family Head Jalen Linwick takes an active interest in Arbitage, while Church Inquisitors tighten investigations.",
+      "arcSummaryGm": "Jalen Linwick sends assassins to test Noah; Renewal's and Decras's followers close in; Inquisitors hunt Lee relentlessly; Noah crafts his first Rank 4 Flawless Rune; Azel sacrifices himself defending Lee from an Inquisitor."
+    },
+    {
+      "book": 5,
+      "title": "Return of the Runebound Professor 5",
+      "publishedYear": 2024,
+      "arcSummaryPublic": "Inquisitorial pressure intensifies at Arbitage as a mysterious Rank 6 figure known as Wizen targets the academy and its Transport Cannon.",
+      "arcSummaryGm": "Wizen (holder of Master Rune Weave) steals the spatial Key from Arbitage's Transport Cannon and drags Noah, Moxie, and Lee into the Demon Realm (the Damned Plains)."
+    },
+    {
+      "book": 6,
+      "title": "Return of the Runebound Professor 6",
+      "publishedYear": 2025,
+      "arcSummaryPublic": "Professor Vermil, Moxie Torrin, and their assistant vanish from Arbitage following the Transport Cannon incident.",
+      "arcSummaryGm": "Stranded in the Damned Plains, Noah (under the alias 'Spider'), Moxie, and Lee conquer Treadon's underworld, overthrow Demon Lord Belkus with Archdemon Yoku's alliance, and raise a demonic army to stop Wizen."
+    },
+    {
+      "book": 7,
+      "title": "Return of the Runebound Professor 7",
+      "publishedYear": 2025,
+      "arcSummaryPublic": "No public word reaches the Arbalest Empire while Vermil's group remains trapped beyond the mortal plane.",
+      "arcSummaryGm": "Noah pursues Wizen to Sievan (Rank 8 Lord of Death); Wizen strikes Sievan and flees into the Line with the only path back to Arbitage. Noah voluntarily enters the Line for their final clash; Wizen dies sacrificing himself to save the Rank 0 demon girl Sticky, who resolves Decras's greatest failure."
+    },
+    {
+      "book": 8,
+      "title": "Return of the Runebound Professor 8",
+      "publishedYear": 2025,
+      "arcSummaryPublic": "Vermil returns to Arbitage with unprecedented power and demonic followers; noble houses fracture as war erupts across the Arbalest Empire.",
+      "arcSummaryGm": "Noah, Moxie, Lee, and demonic students return to Arbitage; Noah crushes treacherous professors, confronts the Apostles, reaches Rank 5 (including Unstable Pandemonium), and faces Father's empire-shattering endgame."
+    },
+    {
+      "book": 9,
+      "title": "Return of the Runebound Professor 9",
+      "publishedYear": 2026,
+      "arcSummaryPublic": "Empire-wide crisis erupts over weapons sealed inside the Bastions while the Truthseekers cult strikes Arbitage students.",
+      "arcSummaryGm": "Father seizes the Long Night from the Bastions; Noah turns noble houses against each other, battles Orlen's Truthseekers cult, defeats and permanently erases Father inside Noah's memories of the Line (with Jalen ascending to Rank 7 to summon Garina), escapes the Beyond and Lost Citadel, and claims the Master Rune Hollow Symphony."
+    },
+    {
+      "book": 10,
+      "title": "Return of the Runebound Professor 10",
+      "publishedYear": 2026,
+      "arcSummaryPublic": "Beyond the Arbalest Empire, major powers gather in Obsidia's city of Aqua Terra for a grand tournament hosted under the Prophet of Renewal.",
+      "arcSummaryGm": "Empowered by Hollow Symphony, Noah reaches Obsidia with his allies scattered; Lee locates him with news that the Apostle's disciples registered everyone for the Aqua Terra tournament hosted by the Rank 8 Prophet of Renewal while Orlen and the Truthseekers continue hunting them."
+    }
+  ],
+  "milestones": [
+    {
+      "id": "B1-START-01",
+      "book": 1,
+      "earliestBook": 1,
+      "phase": "early_campus",
+      "tier": "A",
+      "title": "Vermil's Return & Awakening",
+      "timeWindow": "Book 1, Week 1 (Ch. 1-7; following uncertain border-woods interval)",
+      "prerequisites": [],
+      "publicVisibility": "Rumor spreads at Arbitage that disgraced Rank 1 instructor Magus Vermil survived a border-woods ambush and returned acting blunt, disciplined, and weirdly pragmatic.",
+      "gmSecrets": "In the afterlife Line, Rogue God Decras attacks Goddess Renewal and taints the Waters of Life. Earth music professor Noah Vines accidentally steals a fragment of Decras's power (Master Rune: Sunder, already named in Ch. 7 Pt. 2) and transmigrates into murdered Vermil Linwick's body, bound to a poisoned potion gourd that resurrects him upon death.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B1-SKIN-01",
+      "book": 1,
+      "earliestBook": 1,
+      "phase": "early_campus",
+      "tier": "B",
+      "title": "Early Campus Skinwalker Precaution",
+      "timeWindow": "Book 1, Early Campus (Ch. 9 Pt. 2 & Ch. 17; distinct from Ch. 21 missing-body thread)",
+      "prerequisites": ["B1-START-01"],
+      "publicVisibility": "Faculty post a campus-wide advisory warning students to report uncharacteristic conduct, memory lapses, or suspected Skinwalkers to professors immediately.",
+      "gmSecrets": "Moxie Torrin privately encountered a wounded infiltrator and requested discretion from Vermil (Ch. 9-10 Pt. 1); Ch. 21 concerns Vermil's missing prior corpse and Moxie's coin loan rather than a public Skinwalker hunt, while Moxie confirms formal Skinwalker research in Ch. 70.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B1-TRANS-01",
+      "book": 1,
+      "earliestBook": 1,
+      "phase": "early_campus",
+      "tier": "B",
+      "title": "Transport Cannon & Scorched Acres Hunts",
+      "timeWindow": "Book 1, Day 1 onward (Ch. 10 Pt. 2; variable exam/1h settings in Ch. 42 & 44)",
+      "prerequisites": [],
+      "publicVisibility": "On the outer campus past a marked map pillar stands a stone tower with an exterior astral turret—the Transport Cannon run by Tim (24-hour default return tether, adjustable in special cases), launching mages to zones like the Scorched Acres.",
+      "gmSecrets": "Noah uses repeated deaths and resurrections in the Scorched Acres to learn magic, hunt Slasher Monkeys and Chuckers, and prove his competence to skeptical students Isabel and Todd.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B1-TRAIN-01",
+      "book": 1,
+      "earliestBook": 1,
+      "phase": "training_arc",
+      "tier": "B",
+      "title": "Pre-Exam Training & Joint Drills",
+      "timeWindow": "Book 1 (Ch. 14-37; ~3 weeks down to exam anchor at Ch. 20)",
+      "prerequisites": ["B1-START-01"],
+      "publicVisibility": "Students train intensely for the upcoming practical survival exam; rank-restricted library rune dictionaries and graded Catchpaper are in heavy demand, alongside a market clash between Vermil, Tyler, and Silvertide.",
+      "gmSecrets": "Noah drills Isabel and Todd against Slashers, lets Isabel pick Greater Stone (Ch. 24), handles Ch. 21 missing-body/Moxie loan and Ch. 22 Tyler/Silvertide shop fight, navigates Karina/Linwick leverage and a Ch. 35 Rune Oath, and begins sparring with Moxie Torrin and Emily Torrin.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B1-EXAM-01",
+      "book": 1,
+      "earliestBook": 1,
+      "phase": "practical_exam",
+      "tier": "B",
+      "title": "Practical Survival Exam & Lee's Arrival",
+      "timeWindow": "Book 1 (Ch. 39-48; ~1 month after Vermil's return; 3-hour timed exam)",
+      "prerequisites": ["B1-TRAIN-01"],
+      "publicVisibility": "Proctor Tenfort oversees the 3-hour field survival exam; faculty also confirm the next major survival exam is four months away and three days long. Afterward, Vermil and Moxie run joint classes with a fast new teaching assistant named Lee.",
+      "gmSecrets": "Isabel and Todd pass despite hostility; Noah takes a 1-hour cannon trip (Ch. 44) and brings disguised Gluttony demon Lee onto campus, where Lee demonstrates Body Imbuement while Moxie notes reserve trade-offs (Ch. 48).",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B1-HELL-01",
+      "book": 1,
+      "earliestBook": 1,
+      "phase": "late_book_1",
+      "tier": "A",
+      "title": "Hellreaver Ape Defeat & Missing Master Rune",
+      "timeWindow": "Book 1, Post-exam weeks (Ch. 57-61)",
+      "prerequisites": ["B1-EXAM-01"],
+      "publicVisibility": "Rank 5 Enforcer Neir and Arbitage faculty investigate the shocking defeat of the Scorched Acres' Great Monster (the Hellreaver Ape) and its missing Master Rune; Linwick enforcer Brayden visits campus.",
+      "gmSecrets": "After repeated lethal retries over days, Noah slays the Hellreaver Ape in Ch. 57 (Lee observes aftermath in Ch. 58), and privately tests Master Rune Combustion in Ch. 59, discovering lethal oxidation/air-control mechanics as Brayden arrives in Ch. 60-61.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B1-RANK-01",
+      "book": 1,
+      "earliestBook": 1,
+      "phase": "late_book_1",
+      "tier": "A",
+      "title": "Vermil Reaches Rank 2 & Linwick Departure",
+      "timeWindow": "Book 1 Finale (Ch. 68 initial Rank 2; Ch. 89 Flawless upgrade; Ch. 90 Deadlands exit)",
+      "prerequisites": ["B1-HELL-01"],
+      "publicVisibility": "Vermil, Moxie, and their group depart Arbitage toward Linwick territory while Arbitage maintains academic research and business tracks; regional travelers warn of counterfeit rune scams, Root Fiends, Snufflers, and Deadlands Paleworms.",
+      "gmSecrets": "Noah forms his FIRST Rank 2 Pyroclastic Resonance (flawed 2 Wind/2 Ash/3 Vibration) in Ch. 68, clashes with Moxie after her Ch. 70 Skinwalker research disclosure, upgrades Pyroclastic Resonance to Flawless (3 Wind/1 Ash/3 Vibration) in Ch. 89 while losing a prior body imbuement, and exits the Deadlands in Ch. 90.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B2-ESTATE-01",
+      "book": 2,
+      "earliestBook": 2,
+      "phase": "linwick_arc",
+      "tier": "A",
+      "title": "Linwick Estate Bluff & Father Confrontation",
+      "timeWindow": "Book 2, Early-Mid",
+      "prerequisites": ["B1-RANK-01"],
+      "publicVisibility": "Magus Vermil visits his adoptive branch of the Linwick Estate; an incident occurs inside the booby-trapped Linwick vault/catacombs.",
+      "gmSecrets": "Noah bluffs Father (posing as the demon Azel that Father expected to possess Vermil) to extract how to kill Azel. Noah steals the sentient hungry Linwick Grimoire (which eats the Record of the Deceased, revealing the real Father is dead) and discovers Isabel and Todd come from murdered, blacklisted noble houses.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B2-EXAM-02",
+      "book": 2,
+      "earliestBook": 2,
+      "phase": "survival_exam_arc",
+      "tier": "A",
+      "title": "Rigged Survival Exam & Vibrant Woods",
+      "timeWindow": "Book 2, Late",
+      "prerequisites": ["B2-ESTATE-01"],
+      "publicVisibility": "The major Survival Exam erupts into chaos with abnormal monster waves and faculty scandals.",
+      "gmSecrets": "Hostile nobles and Professor Jakob sabotage Isabel's escape amulet to steal her inherited Soul Master Rune; Todd kills Marley to survive; Eline Torrin loses a high-stakes exam bet to Revin; Lee replaces two inferior runes with perfect Rank 3 Umbral Body runes from the Vibrant Woods Shadow Jaguar (Ch. 2.63).",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B3-AZEL-01",
+      "book": 3,
+      "earliestBook": 3,
+      "phase": "summer_break",
+      "tier": "A",
+      "title": "Azel's Return & Mind Meld Reworking",
+      "timeWindow": "Book 3, Early",
+      "prerequisites": ["B2-EXAM-02"],
+      "publicVisibility": "Arbitage enters summer break while rumors circulate of unusual agents watching faculty.",
+      "gmSecrets": "Azel escapes Noah's mind into mortal form; Renewal and Decras's agents tighten their search for Sunder; Noah uses Mind Meld potions to enter allies' soul spaces and use Sunder to rebuild flawed runes into Flawless/Complete matrices.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B3-TORRIN-01",
+      "book": 3,
+      "earliestBook": 3,
+      "phase": "torrin_arc",
+      "tier": "A",
+      "title": "House Torrin & Fall of Magus Evergreen",
+      "timeWindow": "Book 3, Climax",
+      "prerequisites": ["B3-AZEL-01"],
+      "publicVisibility": "Torrin Family Head Magus Evergreen is assassinated during an internal family upheaval, freeing Moxie Torrin from execution recall.",
+      "gmSecrets": "Because Noah, Moxie, and Lee cannot beat Evergreen head-on, they engineer an opening for a disgruntled subordinate to assassinate Evergreen (who secretly dealt with Wizen). Sunder manifests black ropes to pull Noah's dismembered body back together during combat.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B4-JALEN-01",
+      "book": 4,
+      "earliestBook": 4,
+      "phase": "linwick_test",
+      "tier": "A",
+      "title": "Jalen Linwick's Assassins & Rank 4 Flawless Breakthrough",
+      "timeWindow": "Book 4",
+      "prerequisites": ["B3-TORRIN-01"],
+      "publicVisibility": "Linwick Family Head Jalen Linwick takes an active interest in Arbitage; Church Inquisitors deploy Blood Runes hunting a rogue demon.",
+      "gmSecrets": "Jalen sends assassins to test Noah, is delighted when Noah refuses to grovel, and begins summoning him for darts; Noah forges a Rank 4 Flawless Rune; Bishop Ferdinand (Church of Repose) enters Arbalest and is shadowed by Garina; Inquisitors corner Lee, and Azel dies saving Lee's life.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B5-WIZEN-01",
+      "book": 5,
+      "earliestBook": 5,
+      "phase": "wizen_crisis",
+      "tier": "A",
+      "title": "Wizen's Advance & The Transport Cannon Ambush",
+      "timeWindow": "Book 5",
+      "prerequisites": ["B4-JALEN-01"],
+      "publicVisibility": "A terrifying Rank 6 mind/puppet mage named Wizen strikes Arbitage, defeats multiple Rank 5–6 defenders including Neir and Silvertide, and steals the spatial Key from the Transport Cannon.",
+      "gmSecrets": "Wizen wields the Master Rune Weave (stolen from Decras) and seeks Sievan to pull his dead daughter Bella from the Line. Wizen uses the Cannon Key to drag Noah, Moxie, and Lee into the Demon Realm (Damned Plains).",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B6-TREADON-01",
+      "book": 6,
+      "earliestBook": 6,
+      "phase": "demon_realm",
+      "tier": "A",
+      "title": "Spider Conquers Treadon (Damned Plains)",
+      "timeWindow": "Book 6",
+      "prerequisites": ["B5-WIZEN-01"],
+      "publicVisibility": "In Arbitage, Vermil, Moxie, and Lee remain missing; Silvertide steps in to cover teaching duties.",
+      "gmSecrets": "In the Damned Plains, Noah adopts the alias 'Spider', conquers Treadon's streetlord underworld alongside Moxie and Lee, allies with prophecy Archdemon Yoku (Yoru), overthrows Demon Lord Belkus, and raises a demonic student force to hunt Wizen.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B7-LINE-01",
+      "book": 7,
+      "earliestBook": 7,
+      "phase": "return_to_the_line",
+      "tier": "A",
+      "title": "Sievan's Doorstep, Return to the Line & Wizen's Sacrifice",
+      "timeWindow": "Book 7",
+      "prerequisites": ["B6-TREADON-01"],
+      "publicVisibility": "No mortal news; cosmic tremors ripple behind the veil as Judgement punishes Renewal for Wizen's breach.",
+      "gmSecrets": "Noah tracks Wizen to Rank 8 Archdemon Sievan (Lord of Death). Wizen wounds Sievan and flees into the Line, taking the only route back to Arbitage. Noah voluntarily re-enters the Line to fight Wizen; Wizen sacrifices his life to revive/save Rank 0 demon girl Sticky (resolving Decras's core failure). Lee eats her own runes in Ch. 579 to bite a Rank 4 'Fragment of Self' directly off Decras; Decras saves Renewal from Rank 11 High God Judgement.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B8-RETURN-01",
+      "book": 8,
+      "earliestBook": 8,
+      "phase": "empire_war_prelude",
+      "tier": "A",
+      "title": "Triumphant Return to Arbitage, Rank 5 & Father's Opening Move",
+      "timeWindow": "Book 8",
+      "prerequisites": ["B7-LINE-01"],
+      "publicVisibility": "Vermil returns to Arbitage with Moxie, Lee, and demonic students, confronting Advanced Track Head Godric and hostile faculty as Arbalest spirals toward civil war.",
+      "gmSecrets": "Noah kills treacherous professors who targeted his students, clashes with the Apostles, reaches Rank 5 (forming 'Unstable Pandemonium', which Decras warns the divine Order would destroy the world over), and fixes Tim's runes—just as Father launches the war for Arbalest's existence.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B9-LONGNIGHT-01",
+      "book": 9,
+      "earliestBook": 9,
+      "phase": "arbalest_war",
+      "tier": "A",
+      "title": "The Long Night, Truthseekers & Father's Erasure",
+      "timeWindow": "Book 9",
+      "prerequisites": ["B8-RETURN-01"],
+      "publicVisibility": "War erupts over ancient weapons sealed inside the Bastions; the Truthseekers demon cult hunts Arbitage students; the Arbalest power structure collapses.",
+      "gmSecrets": "Father claims the Long Night from the Bastions while Orlen's Truthseekers attack Noah's students. Jalen Linwick ascends to Rank 7 in battle to draw Garina's intervention. Noah defeats Father—trapping and erasing Father's soul completely inside Noah's memories of the Line—escapes the Beyond and the Lost Citadel, and claims the Master Rune 'Hollow Symphony' from the Night's Shadow.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "B10-OBSIDIA-01",
+      "book": 10,
+      "earliestBook": 10,
+      "phase": "obsidia_arc",
+      "tier": "A",
+      "title": "Arrival in Obsidia & The Aqua Terra Tournament",
+      "timeWindow": "Book 10",
+      "prerequisites": ["B9-LONGNIGHT-01"],
+      "publicVisibility": "Across Obsidia, powerful mages gather in Aqua Terra—home city of the Rank 8 Prophet of Renewal—for a major empire-wide tournament.",
+      "gmSecrets": "Empowered by Hollow Symphony, Noah reaches Obsidia after Father's death to find his allies scattered. Lee finds him with intel that the Apostle's disciples registered everyone for the Aqua Terra tournament under the hostile Rank 8 Prophet of Renewal while Orlen's Truthseekers continue closing in.",
+      "verificationStatus": "verified"
+    }
+  ]
+}

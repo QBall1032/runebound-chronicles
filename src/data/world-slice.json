@@ -1,0 +1,114 @@
+{
+  "locations": [
+    {
+      "id": "arbitage_host_dorm",
+      "name": "Lower Commons Dormitory \u2014 Room 14",
+      "zone": "academy_hub",
+      "phase": "academy",
+      "exits": [
+        "arbitage_courtyard"
+      ],
+      "description": "A cramped scholarship dorm with low timber rafters, an improvised wooden extension nailed to the foot of the bed, a cracked washbasin mirror, and a worn courier satchel slung over a chair."
+    },
+    {
+      "id": "arbitage_courtyard",
+      "name": "Arbitage Courtyard & Notice Board",
+      "zone": "academy_hub",
+      "phase": "academy",
+      "exits": [
+        "arbitage_host_dorm",
+        "general_lecture_hall",
+        "campus_market",
+        "transport_cannon_pad"
+      ],
+      "description": "Flagstone walkways lined with student notice boards (bearing early faculty warnings), sparring circles, and crossing streams of students between lectures."
+    },
+    {
+      "id": "general_lecture_hall",
+      "name": "North Hall \u2014 General Track Lecture Tier",
+      "zone": "academy_hub",
+      "phase": "academy",
+      "exits": [
+        "arbitage_courtyard"
+      ],
+      "description": "A steep amphitheater of scarred oak desks packed with forty-plus scholarship and commoner students. Chalk diagrams of Rank 1 rune matrices cover the slate behind Professor Korr's lectern."
+    },
+    {
+      "id": "campus_market",
+      "name": "Arbitage Outer Arcade & Market Stalls",
+      "zone": "academy_hub",
+      "phase": "academy",
+      "exits": [
+        "arbitage_courtyard",
+        "transport_cannon_pad"
+      ],
+      "description": "Canopied stalls selling Catchpaper, ink, stamina draughts, and monster-harvested scraps. Brokers like Gideon Marsh haggle sharply with students short on silver."
+    },
+    {
+      "id": "transport_cannon_pad",
+      "name": "Astral Transport Cannon Pad",
+      "zone": "academy_hub",
+      "phase": "academy",
+      "exits": [
+        "arbitage_courtyard",
+        "campus_market",
+        "scorched_acres_fringe"
+      ],
+      "description": "Stone launch platform run by Tim. Default astral tether return is 24 hours; off-campus launches require legitimate clearance, coin, or supervised practical eligibility."
+    },
+    {
+      "id": "scorched_acres_fringe",
+      "name": "Scorched Acres \u2014 Outer Fringe",
+      "zone": "hunting_zone",
+      "phase": "expedition",
+      "exits": [
+        "transport_cannon_pad"
+      ],
+      "description": "Charred scrubland and cracked basalt ridges patrolled by Rank 1 monsters. Lethal to an unprepared solo student."
+    }
+  ],
+  "monsters": [
+    {
+      "id": "mon_slasher_monkey",
+      "name": "Slasher Monkey",
+      "rank": 1,
+      "maxHp": 35,
+      "traits": [
+        "agile_ambusher",
+        "razor_claws"
+      ],
+      "dropPool": [
+        "Wind",
+        "Force"
+      ]
+    },
+    {
+      "id": "mon_ash_hide_hound",
+      "name": "Ash-Hide Hound",
+      "rank": 1,
+      "maxHp": 42,
+      "traits": [
+        "heat_resistant",
+        "pack_flanker"
+      ],
+      "dropPool": [
+        "Fire",
+        "Stone"
+      ]
+    },
+    {
+      "id": "mon_static_skitterer",
+      "name": "Static Skitterer",
+      "rank": 1,
+      "maxHp": 30,
+      "traits": [
+        "erratic_dash",
+        "shock_carapace"
+      ],
+      "dropPool": [
+        "Lightning",
+        "Wind"
+      ]
+    }
+  ]
+}

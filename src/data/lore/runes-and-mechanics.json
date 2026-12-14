@@ -1,0 +1,338 @@
+{
+  "series": "Return of the Runebound Professor",
+  "spoilerFirewallRule": "Every rule, rune, Master Rune, and progression track carries earliestBook (1-10) and strictly separates publicKnowledge from gmSecrets. Cross-references src/data/crucibleCatalog.ts (38 synthesis recipes, 93 archive runes, 10 rank ceilings).",
+  "crucibleCrossReference": {
+    "sourceFile": "src/data/crucibleCatalog.ts",
+    "canonicalRecipesCount": 38,
+    "archiveRunesCount": 93,
+    "rankPowerCeilingsCount": 10
+  },
+  "coreMechanics": [
+    {
+      "id": "mech_soul_space_seven_slots",
+      "name": "Soul Space & Seven-Slot Advancement",
+      "earliestBook": 1,
+      "publicKnowledge": "Every mage possesses an internal Soul Space holding up to 7 active runes at their current highest rank tier. Combining 7 filled Rank N runes through conceptual intent ascends them into a single Rank N+1 rune. Rank 1 runes are fundamental aspects and cannot be partially flawed.",
+      "gmSecrets": "The first Rank 2 rune acts as a structural keystone (linchpin) inside the soul. Ripping it or other bound runes out inflicts severe Soul Scaffolding damage that takes months or years to heal naturally.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_greater_vs_lesser_runes",
+      "name": "Greater vs. Lesser Runes",
+      "earliestBook": 1,
+      "publicKnowledge": "Runes within a rank vary in quality between Lesser and Greater grades. Greater runes grow significantly stronger at maturity, whereas Lesser runes fill with soul energy more quickly but hit a much lower ceiling.",
+      "gmSecrets": "Noble houses monopolize Greater rune harvesting and dictionaries to keep commoners stuck on fast-filling Lesser builds that stall out around Rank 2-3.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_complete_flawless_runes",
+      "name": "Complete ('Flawless') Runes & Elemental Variety",
+      "earliestBook": 1,
+      "publicKnowledge": "Senior rune theorists know that ascension quality depends heavily on narrow, crisp conceptual intent and balanced elemental ratios. Over-stacking a single element produces unstable higher-tier runes.",
+      "gmSecrets": "Noah calls 100%-harmony runes 'Flawless' inside the Arbalest Empire; outside the Empire (revealed in later books), the wider world calls them 'Complete' runes and considers them the true foundation of elite advancement.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_soul_energy_absorption",
+      "name": "Soul Energy Absorption & Rune Replacement",
+      "earliestBook": 1,
+      "sourceIds": ["CAN-0003", "CAN-0010"],
+      "publicKnowledge": "Slaying monsters (or mages) releases ambient soul energy that fills active runes at varying rates depending on rune grade. Temporary casting exhaustion is distinct from long-term advancement fullness, and discarding a weak rune forfeits its stored energy.",
+      "gmSecrets": "Dense soul energy absorption can partially substitute for mundane sustenance like food and sleep during prolonged combat. Rune replacement retention rates are actor-specific rather than governed by a universal conversion formula.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_catchpaper_and_counterfeits",
+      "name": "Catchpaper Grades, Extraction Risk & Counterfeit Runes",
+      "earliestBook": 1,
+      "sourceIds": ["CAN-0008", "CAN-0010"],
+      "publicKnowledge": "Catchpaper comes in different material capacity grades—higher-rank runes require superior parchment independent of casting reserves. Shattering combined runes risks severe, lasting soul injury. Regional markets also carry counterfeit or degraded rune risks, though visual differences or low prices alone do not prove fraud without provenance checks.",
+      "gmSecrets": "High-grade grimoires can store vast libraries of runes; Noah later steals a sentient, hungry Linwick Grimoire in Book 2 that literally eats Catchpaper and books with a paper tongue and houses a trapped ancient soul.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_magic_shields_vs_kinetics",
+      "name": "Magic Shields vs. Physical Kinetics",
+      "earliestBook": 1,
+      "sourceIds": ["CAN-0003", "CAN-0010"],
+      "publicKnowledge": "Standard runic barriers and magical shields are designed to intercept spellfire and elemental projections; they do not automatically negate mundane physical momentum.",
+      "gmSecrets": "Noah repeatedly exploits this blind spot against arrogant high-rank mages—such as propelling himself with wind to punch Rank 5 shield-user Gentil square in the face, or later crafting Rank 4 Crumbling Space to ignore magical shields altogether.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_body_and_item_imbuement",
+      "name": "Body Imbuement & Equipment Imbuement",
+      "earliestBook": 1,
+      "sourceIds": ["CAN-0003", "CAN-0010"],
+      "publicKnowledge": "Runes can be imbued directly into enchanted equipment (weapons, armor, flying swords costing roughly 2 gold) or, through demanding advanced technique, imbued directly into a practitioner's physical body—carrying stamina/reserve trade-offs, actor-specific elemental prerequisites, and risk of losing prior imbuements when upgrading combined runes.",
+      "gmSecrets": "Lee teaches Body Imbuement during late Book 1/early Book 2 training (with Moxie warning students about reserve trade-offs; Todd displays natural talent for it). In Ch. 89, upgrading Pyroclastic Resonance causes Noah to lose an earlier body imbuement.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_rune_oaths",
+      "name": "Binding Rune Oaths",
+      "earliestBook": 1,
+      "publicKnowledge": "Mages can swear formal magical Rune Oaths bound to their soul structure, carrying severe backlash if violated.",
+      "gmSecrets": "Noah swears binding oaths strategically—including his Book 1/2 oath with Karina to protect Todd and Isabel, and carefully worded pacts with Lee and later demonic allies.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_sunder_and_mind_meld_reworking",
+      "name": "Rune Splitting (Sunder) & Mind Meld Reworking",
+      "earliestBook": 2,
+      "publicKnowledge": "Conventional wisdom holds that once a flawed Rank 2+ rune is forged, it is permanent unless violently torn from the soul at catastrophic scaffolding cost.",
+      "gmSecrets": "Using his Master Rune Sunder paired with foul-tasting Mind Meld Potions (tastes like grass and copper), Noah can enter an ally's Soul Space, cleanly split a flawed composite rune back into its 7 components without scaffolding trauma, and re-forge it into a Flawless/Complete rune.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_rank4_domains_and_demons",
+      "name": "Rank 4 Domains vs. Demon Transformation",
+      "earliestBook": 3,
+      "publicKnowledge": "Reaching Rank 4 marks the threshold of middle-tier mastery, awakening a mage's personal Domain that projects ambient elemental authority across their surroundings.",
+      "gmSecrets": "Because Demons' bodies are fused much more closely to their souls (having been created by Decras as living runes), reaching Rank 4 triggers a profound physical/structural metamorphosis instead of a standard human Domain.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_demon_summoning_and_binding",
+      "name": "Demon Summoning & Circle Mapping",
+      "earliestBook": 2,
+      "publicKnowledge": "Demon summoning is strictly forbidden across the Arbalest Empire and aggressively purged by Church Inquisitors.",
+      "gmSecrets": "Summoning a demon from the Damned Plains is surprisingly easy, but binding one safely requires mapping every single rune in the demon's soul into the summoning circle—a flaw that doomed original Vermil Linwick and allowed Lee to slip free.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mech_divine_ranks_and_the_beyond",
+      "name": "Rank 10 Gods, Rank 11 High Gods & The Beyond",
+      "earliestBook": 7,
+      "publicKnowledge": "No public Arbalest scholarship documents ranks reliably beyond Rank 7; the Empire itself appears mysteriously capped.",
+      "gmSecrets": "Gods such as Renewal and Decras occupy Rank 10, while High Gods of the Divine Order like Judgement reach Rank 11. Separately, 'The Beyond' is a forbidden cosmic power source that grants immense strength quickly while devouring the user's mind and soul from within.",
+      "verificationStatus": "verified"
+    }
+  ],
+  "rankProgressionScale": [
+    {
+      "rank": 1,
+      "earliestBook": 1,
+      "bracket": "Low",
+      "publicKnowledge": "Foundational tier. Single-aspect runes within arm's reach or short range; standard Arbitage first-year student baseline.",
+      "gmSecrets": "All Rank 1 runes are structurally pure (100% Flawless). Seven Rank 1 runes combine into the keystone Rank 2 rune.",
+      "verificationStatus": "verified"
+    },
+    {
+      "rank": 2,
+      "earliestBook": 1,
+      "bracket": "Low",
+      "publicKnowledge": "Tactical combat tier. Focused projections over skirmish corridors; typical general-track Arbitage lecturer baseline.",
+      "gmSecrets": "First Rank 2 rune becomes the soul's linchpin. Exact ingredient ratios (e.g. 3 Wind / 1 Ash / 3 Vibration for Flawless Pyroclastic Resonance) govern whether it is Flawed or Flawless.",
+      "verificationStatus": "verified"
+    },
+    {
+      "rank": 3,
+      "earliestBook": 1,
+      "bracket": "Low",
+      "publicKnowledge": "Vanguard tier. Room-scale battlefield disruption and lethal mobility; senior faculty and elite regional hunters.",
+      "gmSecrets": "High-tier monsters like the Shadow Jaguar in Vibrant Woods carry Rank 3 runes (e.g. Umbral Body).",
+      "verificationStatus": "verified"
+    },
+    {
+      "rank": 4,
+      "earliestBook": 2,
+      "bracket": "Middle",
+      "publicKnowledge": "Domain tier. Awakens sustained ambient Domain authority; rare among Arbitage faculty and noble house elites.",
+      "gmSecrets": "Demons undergo structural body transformation here. Moxie awakens her Vine/Thorn/Flower Plant Domain; Noah forges his first Rank 4 Flawless Rune in Book 4.",
+      "verificationStatus": "verified"
+    },
+    {
+      "rank": 5,
+      "earliestBook": 3,
+      "bracket": "Middle",
+      "publicKnowledge": "Siege tier. Building-scale destruction and conjuration without ambient material; senior noble house enforcers and high Inquisitors.",
+      "gmSecrets": "Noah reaches Rank 5 in Book 8, including Unstable Pandemonium—a rune so volatile Decras warns the Divine Order would destroy the world over it.",
+      "verificationStatus": "verified"
+    },
+    {
+      "rank": 6,
+      "earliestBook": 4,
+      "bracket": "Middle",
+      "publicKnowledge": "Regional power tier. City-block devastation and soul-imbued authority; top rulers of Great Houses and academy headmasters.",
+      "gmSecrets": "Rank 6 powers include Wizen (Master Rune: Weave), Archdemon Yoku (5x Rank 6 Silver Moonlight + Moonlight Prophecy), Jalen Linwick (until his Book 9 ascension), and Garina's threshold watch.",
+      "verificationStatus": "verified"
+    },
+    {
+      "rank": 7,
+      "earliestBook": 5,
+      "bracket": "High",
+      "publicKnowledge": "Mythic tier. Rumored empire-shaking power; virtually unseen publicly inside Arbalest.",
+      "gmSecrets": "Arbalest Empire is secretly capped as a test bed—anyone ascending to Rank 7 triggers intervention and exile by Garina (exploited by Jalen Linwick in Book 9).",
+      "verificationStatus": "verified"
+    },
+    {
+      "rank": 8,
+      "earliestBook": 7,
+      "bracket": "High",
+      "publicKnowledge": "Planetary/Continental legend; unheard of inside Book 1 Arbalest.",
+      "gmSecrets": "Includes Sievan (Rank 8 Demon Lord of Death in the Damned Plains) and the Rank 8 Prophet of Renewal who hosts the Aqua Terra tournament in Obsidia (Book 10).",
+      "verificationStatus": "verified"
+    },
+    {
+      "rank": 9,
+      "earliestBook": 8,
+      "bracket": "High",
+      "publicKnowledge": "Mythological apex; no public documentation in Arbalest.",
+      "gmSecrets": "Stellar-tier transitional rung below Rank 10 divinity; specific named Rank 9 individuals in prose remain unverified from current sources.",
+      "verificationStatus": "partial_needs_source_check"
+    },
+    {
+      "rank": 10,
+      "earliestBook": 7,
+      "bracket": "Divine",
+      "publicKnowledge": "Godhood; worshipped in distant religious doctrine (such as the Church of Repose).",
+      "gmSecrets": "True Gods like Renewal and Rogue God Decras occupy Rank 10.",
+      "verificationStatus": "verified"
+    },
+    {
+      "rank": 11,
+      "earliestBook": 8,
+      "bracket": "High Divine",
+      "publicKnowledge": "Completely unknown to mortal scholarship.",
+      "gmSecrets": "Rank 11 High Gods such as Judgement govern the Divine Order and enforce cosmic laws against rogue gods and forbidden runes.",
+      "verificationStatus": "verified"
+    }
+  ],
+  "masterRunes": [
+    {
+      "id": "mr_sunder",
+      "name": "Sunder",
+      "earliestBook": 1,
+      "gmOnlyInPublicMode": true,
+      "holderHistory": "Stolen from Rogue God Decras in the Line -> Noah Vines (Book 1+)",
+      "publicKnowledge": "Completely unknown publicly in Book 1; Master Runes in general are rare, legendary anomalies coveted by Great Houses and academies.",
+      "gmSecrets": "Active effect cleanly splits physical objects, enemies, or even composite runes back into their constituent parts without tearing Soul Scaffolding. Passive effect tethers Noah's soul to his poisoned potion gourd for resurrection and later pulls his dismembered body back together with black ropes.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mr_combustion",
+      "name": "Combustion",
+      "earliestBook": 1,
+      "gmOnlyInPublicMode": true,
+      "holderHistory": "Hellreaver Ape (Scorched Acres) -> Noah Vines (Late Book 1+)",
+      "publicKnowledge": "Late Book 1 Arbitage faculty launch quiet security inquiries after a Great Monster (Hellreaver) is slain in the Scorched Acres and its Master Rune vanishes.",
+      "gmSecrets": "Controls oxidation-reduction chemistry directly—igniting explosive blasts or silently suffocating foes by halting oxygen reactions inside their lungs.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mr_isabel_soul",
+      "name": "Isabel's Family Soul Master Rune",
+      "earliestBook": 2,
+      "holderHistory": "Isabel's family -> Isabel (Book 2+)",
+      "publicKnowledge": "Isabel's family suffered mysterious noble blacklisting before Book 1.",
+      "gmSecrets": "An inherited soul-aspect Master Rune secretly targeted by corrupt nobles and faculty (including Professor Jakob/Verrud). Exact canonical title of the rune needs source check.",
+      "verificationStatus": "partial_needs_source_check"
+    },
+    {
+      "id": "mr_fragment_of_renewal",
+      "name": "Fragment of Renewal",
+      "earliestBook": 3,
+      "holderHistory": "Leaked from Goddess Renewal -> Noah Vines (via Mascot, Book 2-3+)",
+      "publicKnowledge": "Church of Repose preaches Renewal's restorative grace, though mortals do not know a rogue fragment circulates.",
+      "gmSecrets": "Allows Noah to heal catastrophic Soul Scaffolding damage and biological trauma that would otherwise cripple a mage for years.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mr_broken_enveloping_dark",
+      "name": "Broken Enveloping Dark",
+      "earliestBook": 4,
+      "holderHistory": "Merged into Lee's Rank 4 Demon Rune (Book 4-7)",
+      "publicKnowledge": "Unknown publicly.",
+      "gmSecrets": "A damaged Master Rune fused with Lee's Rank 4 demon rune until Ch. 579 (Book 7), when Lee devours all her own runes to bite a divine Rank 4 'Fragment of Self' directly off God Decras.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mr_weave",
+      "name": "Weave",
+      "earliestBook": 5,
+      "holderHistory": "Stolen from Decras -> Wizen (Books 5-7)",
+      "publicKnowledge": "Unknown publicly in early books; associated with the mysterious Rank 6 attacker Wizen from Book 5 onward.",
+      "gmSecrets": "Direct conceptual counterpart to Sunder; weaves and binds threads, souls, and plant-stuffed corpse puppets.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mr_moonlight_prophecy",
+      "name": "Moonlight Prophecy",
+      "earliestBook": 6,
+      "holderHistory": "Archdemon Yoku (Damned Plains / Treadon, Book 6+)",
+      "publicKnowledge": "Unknown in the mortal Arbalest Empire.",
+      "gmSecrets": "Reveals branching future probabilities; forcing eye contact floods a target's mind with infinite futures, turning them into living husks. Represents rigid, inflexible control.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mr_the_long_night",
+      "name": "The Long Night (Bastion Weapon)",
+      "earliestBook": 8,
+      "holderHistory": "Sealed in an Arbalest Bastion -> Seized by Father (Books 8-9)",
+      "publicKnowledge": "Rumors of an empire-shattering ancient weapon broken out of the Bastions during the Book 9 crisis.",
+      "gmSecrets": "Seized by Father during his endgame in Books 8-9. Exact classification as a formal Master Rune vs. unique Bastion artifact needs source check.",
+      "verificationStatus": "partial_needs_source_check"
+    },
+    {
+      "id": "mr_hollow_symphony",
+      "name": "Hollow Symphony",
+      "earliestBook": 9,
+      "holderHistory": "The Night's Shadow -> Noah Vines (Late Book 9 / Book 10)",
+      "publicKnowledge": "Completely unknown inside Arbalest.",
+      "gmSecrets": "Major musical/void Master Rune claimed from the Night's Shadow at the climax of Book 9, empowering Noah as he arrives in Obsidia in Book 10.",
+      "verificationStatus": "verified"
+    }
+  ],
+  "verifiedCharacterRuneTracks": [
+    {
+      "characterId": "npc_noah",
+      "characterName": "Noah Vines (Professor Vermil)",
+      "publicCharacterName": "Professor Vermil Linwick",
+      "earliestBook": 1,
+      "publicKnowledge": "Begins Book 1 as a Rank 1 instructor with basic Wind magic; reaches Rank 2 near the end of Book 1.",
+      "gmSecrets": "R1 Wind -> R2 Pyroclastic Resonance (Ch. 68 flawed 2 Wind/2 Ash/3 Vibration; Ch. 89 Flawless 3 Wind/1 Ash/3 Vibration) & Deafening Thunderstorm -> R3 Natural Disaster -> R4 Natural Disaster, Crumbling Space (ignores magic shields), Warped Matter, Empty Proliferation, Consuming Rot, Spatial Deharmonisation, Fractured Reality -> R5 Unstable Pandemonium (feared by Decras as an Order-triggering calamity).",
+      "verificationStatus": "verified"
+    },
+    {
+      "characterId": "npc_todd",
+      "characterName": "Todd",
+      "earliestBook": 1,
+      "publicKnowledge": "Rank 1 fire-oriented student in Vermil's blacklisted class with grit for frontline combat.",
+      "gmSecrets": "Lesser Fire/Heat -> Greater Fire -> Perfect Rank 2 Steam (4 Fire + 3 Water) + Ice + Stone armor, combined with strong natural aptitude for Body Imbuement.",
+      "verificationStatus": "verified"
+    },
+    {
+      "characterId": "npc_emily",
+      "characterName": "Emily Torrin",
+      "earliestBook": 1,
+      "publicKnowledge": "Promising main-branch House Torrin heiress specializing in cold/ice archery under Moxie's tutelage.",
+      "gmSecrets": "Builds Greater Ice, Greater Water, Frozen Tree, and Frost Creation for precision ice-archery combat.",
+      "verificationStatus": "verified"
+    },
+    {
+      "characterId": "npc_moxie",
+      "characterName": "Moxie Torrin",
+      "earliestBook": 1,
+      "publicKnowledge": "Arbitage faculty member wielding House Torrin Vine and Thorn plant magic with fast-sprouting combat seeds.",
+      "gmSecrets": "After breaking free of Evergreen in Book 3, integrates Flower runes into her Vine/Thorn build and unlocks a Rank 4 Plant Domain capable of blooming from any organic matter.",
+      "verificationStatus": "verified"
+    },
+    {
+      "characterId": "npc_lee",
+      "characterName": "Lee",
+      "earliestBook": 1,
+      "publicKnowledge": "Alarmingly fast post-exam teaching assistant skilled in Body Imbuement and close-quarters combat.",
+      "gmSecrets": "Starts Book 1 as Rank 3 demon (flawed 6 Shift + 1 Shadow with Absorption) -> gains 2x Rank 3 Umbral Body (Shadow Jaguar) + Greater Space (Brayden) + Azel's Demon Rune + Smoldering Warp -> Rank 4 Demon Rune merged with Broken Enveloping Dark -> Ch. 579 devours all her runes to bite a divine Rank 4 Fragment of Self from Decras.",
+      "verificationStatus": "verified"
+    },
+    {
+      "characterId": "npc_yoku",
+      "characterName": "Archdemon Yoku",
+      "earliestBook": 6,
+      "publicKnowledge": "Unknown inside the mortal Arbalest Empire.",
+      "gmSecrets": "Wields 5x Rank 6 Silver Moonlight runes (Shadow/Light/possibly Metal components) alongside the Master Rune Moonlight Prophecy.",
+      "verificationStatus": "verified"
+    }
+  ]
+}

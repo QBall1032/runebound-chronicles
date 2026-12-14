@@ -1,0 +1,325 @@
+{
+  "series": "Return of the Runebound Professor",
+  "spoilerFirewallRule": "Every location, faction, economy note, and bestiary entry carries earliestBook (1-10) and strictly separates publicKnowledge from gmSecrets. Unverified wiki-only names are explicitly marked.",
+  "locations": [
+    {
+      "id": "loc_arbalest_empire",
+      "name": "Arbalest Empire",
+      "regionType": "empire",
+      "earliestBook": 1,
+      "publicKnowledge": "The ruling human empire housing Arbitage Academy, the Four Great Noble Families, regional cities like Dawnforge, and wild hunting zones.",
+      "gmSecrets": "Secretly maintained as a capped 'test bed' by higher powers: any mage who ascends to Rank 7 inside Arbalest triggers intervention and exile by Garina.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_arbitage_academy",
+      "name": "Arbitage Academy",
+      "regionType": "academy",
+      "earliestBook": 1,
+      "sourceIds": ["CAN-0007", "CAN-0009", "CAN-0010"],
+      "publicKnowledge": "Premier magical academy built among massive ancient trees, featuring deliberately cultivated training zones, the overcrowded General Track, the Advanced Track (headed by Godric), an academic research & business curriculum, Building G classrooms, an infirmary (Hanlin), rank-restricted library rune dictionaries, dorms, dining plan, an obstructive Arbitage Office, and an outer-campus Transport Cannon stone tower with an exterior turret marked by a map pillar.",
+      "gmSecrets": "Site of Noah Vines's Book 1 awakening, early Skinwalker precautions (Ch. 9 & 17), the rigged Book 2 Survival Exam, Inquisitor crackdowns, and Wizen's Book 5 Transport Cannon heist that drags Noah, Moxie, and Lee to the Damned Plains.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_scorched_acres",
+      "name": "Scorched Acres",
+      "regionType": "hunting_zone",
+      "earliestBook": 1,
+      "publicKnowledge": "Charred basalt and scrubland hunting zone accessed via Tim's Astral Transport Cannon (24-hour default return tether). Crawling with Rank 1 Slasher Monkeys; dangerous to solo students.",
+      "gmSecrets": "Primary Book 1 grinding ground where Noah trains Isabel and Todd, recruits disguised demon Lee, and repeatedly dies/resurrects until slaying the Great Monster Hellreaver Ape for Master Rune Combustion.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_vibrant_woods",
+      "name": "Vibrant Woods",
+      "regionType": "hunting_zone",
+      "earliestBook": 1,
+      "publicKnowledge": "Dense, lush hunting zone reachable from Arbitage, notably more lethal than the Scorched Acres and home to higher-rank predators.",
+      "gmSecrets": "Territory of the Rank 3 Shadow Jaguar, which Noah's group defeats by flooding the area with blinding light to harvest Rank 3 Umbral Body runes for Lee.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_deadlands",
+      "name": "The Deadlands",
+      "regionType": "frontier_zone",
+      "earliestBook": 1,
+      "sourceIds": ["CAN-0003", "CAN-0010"],
+      "publicKnowledge": "Dangerous frontier wasteland beyond Arbitage's cultivated zones, inhabited by burrowing hazards such as Paleworms.",
+      "gmSecrets": "Late Book 1 travel boundary traversed around Ch. 89-90 after leaving Arbitage toward Linwick territory.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_linwick_estate",
+      "name": "Linwick Estate & Catacombs",
+      "regionType": "noble_estate",
+      "earliestBook": 2,
+      "publicKnowledge": "Ancestral seat of Great House Linwick, renowned for Space-magic mastery and strict lineage politics.",
+      "gmSecrets": "Contains lethal booby-trapped catacombs, the Record of the Deceased, and the vault from which Noah bluffs Father and steals the sentient hungry Linwick Grimoire in Book 2.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_dawnforge",
+      "name": "Dawnforge",
+      "regionType": "city",
+      "earliestBook": 4,
+      "publicKnowledge": "Major city within the Arbalest Empire.",
+      "gmSecrets": "Site where Noah confronts and kills Wizen's Rank 5 subordinate Gentil beneath a bakery by exploiting magic shields' inability to block a wind-propelled punch.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_bastions",
+      "name": "The Bastions",
+      "regionType": "vaults",
+      "earliestBook": 8,
+      "publicKnowledge": "Heavily guarded imperial strongholds whose deeper contents are classified.",
+      "gmSecrets": "Ancient vaults sealing catastrophic weapons such as 'The Long Night', raided by Father during his Book 8-9 empire-shattering campaign.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_arbalest_named_regions_unverified",
+      "name": "Secondary Wiki-Indexed Arbalest Regions (Ardent Desert, Blancwood, Bleached River, Grasslands, Graybarrow, Red Barrens, Snowfield, Whiterock, Windscorned Plateau)",
+      "regionType": "regional_index",
+      "earliestBook": 2,
+      "publicKnowledge": "Named geographic zones across the empire and frontier.",
+      "gmSecrets": "Titles verified on the Runebound Professor Fandom Wiki Locations index, but detailed plot roles, exact book debuts, and monster ecology need direct chapter source check.",
+      "verificationStatus": "partial_needs_source_check"
+    },
+    {
+      "id": "loc_damned_plains_and_treadon",
+      "name": "The Damned Plains & Demon City of Treadon",
+      "regionType": "plane",
+      "earliestBook": 5,
+      "publicKnowledge": "Mythic hellscape mentioned only in Church warnings about forbidden demonology.",
+      "gmSecrets": "The Demon Realm where Wizen traps Noah, Moxie, and Lee at the end of Book 5. Treadon is a brutal demonic metropolis ruled by streetlords, Demon Lord Belkus, and Archdemon Yoku (and borders Rank 8 Lord of Death Sievan's domain), which Noah conquers under the alias 'Spider' in Book 6.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_the_line",
+      "name": "The Line (Afterlife & Waters of Life)",
+      "regionType": "plane",
+      "earliestBook": 1,
+      "gmOnlyInPublicMode": true,
+      "publicKnowledge": "Unknown to living mortals in Arbalest; only echoed faintly in Church of Repose myths.",
+      "gmSecrets": "The metaphysical afterlife queue leading to Renewal's Waters of Life. Site of Decras's Book 1 assault (which gave Noah Sunder), Wizen's Book 7 death/redemption saving Sticky, and Noah's Book 9 final erasure of Father inside Noah's memories of the Line.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_beyond_and_lost_citadel",
+      "name": "Infinite Void, The Beyond & The Lost Citadel",
+      "regionType": "cosmic_plane",
+      "earliestBook": 9,
+      "publicKnowledge": "Completely unknown to mortal academies.",
+      "gmSecrets": "Extradimensional realms Noah traverses and escapes in Book 9 while surviving the Beyond's corrupting influence and claiming Master Rune Hollow Symphony.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "loc_obsidia_and_aqua_terra",
+      "name": "Obsidia & Aqua Terra",
+      "regionType": "continent_city",
+      "earliestBook": 10,
+      "publicKnowledge": "Distant lands beyond the Arbalest Empire, unknown to first-year Arbitage students.",
+      "gmSecrets": "Book 10 setting: Obsidia is a powerhouse region beyond Arbalest; its city Aqua Terra hosts a grand tournament overseen by the Rank 8 Prophet of Renewal, where Noah and his scattered allies are entered by the Apostle's disciples.",
+      "verificationStatus": "verified"
+    }
+  ],
+  "factions": [
+    {
+      "id": "fac_arbitage_and_enforcers",
+      "name": "Arbitage Academy & Academy Enforcers",
+      "earliestBook": 1,
+      "publicKnowledge": "Academic institution governed by senior faculty (including Advanced Track head Godric) and policed by Arbitage Enforcers (such as Neir) who uphold campus rules and hunt anomalies.",
+      "gmSecrets": "Internally compromised by noble blacklists, corrupt professors (e.g. Jakob/Verrud), and institutional cover-ups until Noah's Book 8 return.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fac_house_linwick",
+      "name": "House Linwick (One of the Four Great Families)",
+      "earliestBook": 1,
+      "publicKnowledge": "One of the Four Great Noble Families of Arbalest, renowned for Space magic and strict aristocratic hierarchy. Disgraced instructor Vermil Linwick is a minor/disowned branch member.",
+      "gmSecrets": "Headed by Rank 6 (later Rank 7) Jalen Linwick; secretly includes the monstrous schemer known as 'Father' who orchestrated Vermil's fatal summoning ritual and later steals the Long Night in Books 8-9.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fac_house_torrin",
+      "name": "House Torrin (One of the Four Great Families)",
+      "earliestBook": 1,
+      "publicKnowledge": "One of the Four Great Noble Families, specializing in Plant (Vine/Thorn) and Ice magic. Main-branch members bear silver/white hair (Emily, Contessa), while side branches bear red hair (Moxie).",
+      "gmSecrets": "Ruthlessly controlled by head Magus Evergreen (who routinely executes retiring bodyguards who know family secrets) until Noah and Moxie engineer Evergreen's assassination in Book 3.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fac_other_great_families_unverified",
+      "name": "Remaining Two Great Families of Arbalest",
+      "earliestBook": 1,
+      "publicKnowledge": "Arbalest is ruled alongside the crown by Four Great Noble Families.",
+      "gmSecrets": "Houses Linwick and Torrin are fully verified; the canonical names and elemental specialties of the other two Great Families remain unverified in current extracted sources and need source check.",
+      "verificationStatus": "unverified"
+    },
+    {
+      "id": "fac_church_of_repose",
+      "name": "Church of Repose & Inquisitors",
+      "earliestBook": 1,
+      "publicKnowledge": "Religious institution devoted to the Goddess Renewal, revered for healing and maintaining anti-demon orthodoxy across the Empire.",
+      "gmSecrets": "Includes Bishop Ferdinand and ruthless Inquisitors (such as Inaros) who wield Blood Runes and silver anti-demon beads to hunt Lee and secure stolen divine fragments; linked to the Rank 8 Prophet of Renewal in Obsidia.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fac_apostles",
+      "name": "The Apostles (Disciples of Gods)",
+      "earliestBook": 3,
+      "publicKnowledge": "Rarely spoken of in mundane student circles; whispered as legendary divine champions.",
+      "gmSecrets": "Agents serving Gods like Decras and Renewal who hunt Sunder, clash with Noah at Arbitage in Book 8, and later register Noah's group into the Book 10 Aqua Terra tournament.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fac_truthseekers",
+      "name": "The Truthseekers Cult",
+      "earliestBook": 8,
+      "publicKnowledge": "Dangerous radical cult attacking Arbitage students during the late-empire crisis.",
+      "gmSecrets": "Fanatical demon-worshipping cult led by Orlen, battling Noah across Books 9 and 10 into Obsidia.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fac_divine_order",
+      "name": "The Divine Order vs. Rogue Gods",
+      "earliestBook": 7,
+      "publicKnowledge": "Completely unknown to mortal society.",
+      "gmSecrets": "Cosmic hierarchy led by Rank 11 High Gods like Judgement, enforcing strict metaphysical law against Rogue/Fallen Gods (Decras, later Renewal) and catastrophic anomalies like Noah's Rank 5 Unstable Pandemonium.",
+      "verificationStatus": "verified"
+    }
+  ],
+  "bestiaryAndThreats": [
+    {
+      "id": "mon_slasher_monkey",
+      "name": "Slasher Monkey",
+      "earliestBook": 1,
+      "rankTier": "Rank 1",
+      "habitat": "Scorched Acres",
+      "publicKnowledge": "Agile, razor-clawed pack ambushers prowling the Scorched Acres. Standard lethal threat during Arbitage practical field exams.",
+      "gmSecrets": "Drop Rank 1 Wind/Force-aligned runes; in Book 1, the local population falls under the Hive Mind command of the Great Monster Hellreaver Ape.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_chucker",
+      "name": "Chucker",
+      "earliestBook": 1,
+      "rankTier": "Low Rank (Book 1 Field Threat)",
+      "habitat": "Scorched Acres / Early Hunting Zones",
+      "sourceIds": ["CAN-0010"],
+      "publicKnowledge": "Aggressive projectile-hurling monster encountered in early hunting expeditions alongside Slasher Monkeys.",
+      "gmSecrets": "Verified in Book 1 Ch. 16 & Ch. 27 field sessions; requires actual cannon travel before encountering.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_hellreaver_ape",
+      "name": "Hellreaver Ape (Great Monster)",
+      "earliestBook": 1,
+      "rankTier": "Great Monster (Book 1 Apex Threat)",
+      "habitat": "Scorched Acres",
+      "publicKnowledge": "Rare apex Great Monster sightings trigger high-level faculty alerts and hunting-zone lockdowns.",
+      "gmSecrets": "Commands Scorched Acres Slasher Monkeys via Hive Mind and possesses Master Rune 'Combustion'. Noah dies repeatedly testing tactics before slaying it and claiming Combustion.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_shadow_jaguar",
+      "name": "Shadow Jaguar",
+      "earliestBook": 2,
+      "rankTier": "Rank 3",
+      "habitat": "Vibrant Woods",
+      "publicKnowledge": "High-rank ambush predator of the Vibrant Woods that teleports between shadows.",
+      "gmSecrets": "Countered by flooding the battlefield with blinding light to strip away its shadows; drops Rank 3 Umbral Body runes harvested for Lee.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_skinwalkers",
+      "name": "Skinwalkers",
+      "earliestBook": 1,
+      "rankTier": "Variable",
+      "habitat": "Infiltration (Arbalest / Arbitage)",
+      "publicKnowledge": "Notorious shapeshifting infiltrators; Arbitage posts early-term campus precautions warning students to report unnatural behavior to professors.",
+      "gmSecrets": "Crucial canon rule: Skinwalkers can ONLY possess dead bodies. Moxie initially mistakes demon Lee for a Skinwalker while researching a wounded infiltrator in Book 1 (Ch. 9 & Ch. 70).",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_root_fiends",
+      "name": "Root Fiends",
+      "earliestBook": 1,
+      "rankTier": "Low-Mid (suspected regeneration; exact rank unverified)",
+      "habitat": "Imperial roads / wilderness (outside Arbitage)",
+      "sourceIds": ["CAN-0003", "CAN-0010"],
+      "publicKnowledge": "Hostile botanical road monsters encountered on outlying imperial routes outside academy walls.",
+      "gmSecrets": "Verified in late Book 1 travel (Ch. 81-83) alongside Gavin, exhibiting suspected regeneration; keep outside Arbitage bounds until road travel.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_fluffants",
+      "name": "Fluffants",
+      "earliestBook": 1,
+      "rankTier": "Low-Mid Regional Fauna",
+      "habitat": "Windscorned Plateau / Regional Frontiers",
+      "sourceIds": ["CAN-0010"],
+      "publicKnowledge": "Deceptively innocuous regional fauna found along plateau routes—their odd behavior is not a guarantee of safety.",
+      "gmSecrets": "Verified in Book 1 Ch. 51 passage anchors; unlock regional observation only via credible plateau travel.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_snuffler",
+      "name": "Snuffler",
+      "earliestBook": 1,
+      "rankTier": "Regional Predator",
+      "habitat": "Regional Wilderness Routes",
+      "sourceIds": ["CAN-0003", "CAN-0010"],
+      "publicKnowledge": "Lethal regional tracker-beast encountered outside safe imperial settlements.",
+      "gmSecrets": "Verified in Book 1 Ch. 76-77 during late travel; its sensory mechanism remains an observed hypothesis rather than confirmed biology.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_paleworm",
+      "name": "Paleworm",
+      "earliestBook": 1,
+      "rankTier": "Frontier / Deadlands Threat",
+      "habitat": "Deadlands & Frontier Roads",
+      "sourceIds": ["CAN-0003", "CAN-0010"],
+      "publicKnowledge": "Subterranean Deadlands hazard capable of ambushing fortified travelers.",
+      "gmSecrets": "Verified in Book 1 Ch. 89 climax road battle immediately after Noah upgrades Pyroclastic Resonance.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_wiki_secondary_beasts_unverified",
+      "name": "Secondary Wiki-Indexed Monsters (Flower Sappers, Bleaters, Silver Serpent)",
+      "earliestBook": 2,
+      "rankTier": "Unverified",
+      "habitat": "Arbalest wilds",
+      "publicKnowledge": "Regional magical beasts documented in academy bestiaries.",
+      "gmSecrets": "Names verified on the Fandom Wiki; exact rank tiers, combat mechanics, and rune drop pools need direct chapter source check.",
+      "verificationStatus": "unverified"
+    },
+    {
+      "id": "mon_demons",
+      "name": "Demons (Living Runes of the Damned Plains)",
+      "earliestBook": 2,
+      "rankTier": "Rank 0 (e.g. Sticky) to Rank 8+ (e.g. Sievan)",
+      "habitat": "Damned Plains / Summoned",
+      "publicKnowledge": "Feared forbidden entities hunted ruthlessly by the Church of Repose.",
+      "gmSecrets": "Created by Rogue God Decras as living embodiments of runes. They shapeshift, feed on specific emotions/concepts (Desire/Gluttony, Fear, Knowledge, Death), and undergo physical metamorphosis at Rank 4.",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mon_wizen_puppets",
+      "name": "Wizen's Plant Puppets",
+      "earliestBook": 5,
+      "rankTier": "Variable (controlled by Rank 6 Wizen)",
+      "habitat": "Arbalest & Damned Plains",
+      "publicKnowledge": "Unknown until Book 5's attacks.",
+      "gmSecrets": "Corpses and victims stuffed with woven plant matter animated by Wizen's Master Rune Weave.",
+      "verificationStatus": "verified"
+    }
+  ],
+  "economyAndAcademyLife": {
+    "earliestBook": 1,
+    "publicKnowledge": "Currency uses copper, silver, and gold coinage (standard D&D-style conversion in-game; enchanted flying swords cost around 2 gold). Arbitage scholarship students receive basic Lower Commons dorms and a Student Dining Plan, while supplies like Catchpaper, potions, and off-campus Transport Cannon launches require coin or formal clearance.",
+    "gmSecrets": "The Arbitage Office is notoriously bureaucratic and skewed toward noble patronage, pushing commoner and blacklisted students toward dangerous courier work or risky Scorched Acres harvesting.",
+    "verificationStatus": "verified"
+  }
+}

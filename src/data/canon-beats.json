@@ -1,0 +1,94 @@
+{
+  "book": 1,
+  "setting": "Arbitage Academy",
+  "clockMode": "relative_in_world",
+  "beats": [
+    {
+      "id": "B1-START-01",
+      "phase": "early_campus",
+      "tier": "A",
+      "title": "Vermil's Return",
+      "status": "CANON_EXPECTED",
+      "prerequisites": [],
+      "timeWindow": "Week 1 (indefinite forest interval prior to campus return)",
+      "publicVisibility": "Rumor that disgraced Rank 1 instructor Magus Vermil survived a border-woods ambush and is behaving strangely.",
+      "gmSecrets": "Noah Vines has transmigrated into Vermil's poisoned body with gourd-tethered resurrection; discovers Sunder privately."
+    },
+    {
+      "id": "B1-SKIN-01",
+      "phase": "early_campus",
+      "tier": "B",
+      "title": "Early Campus Skinwalker Precaution",
+      "status": "ELIGIBLE",
+      "prerequisites": [
+        "B1-START-01"
+      ],
+      "timeWindow": "Early Book 1 (active before major training arcs)",
+      "publicVisibility": "Official campus notice warning students to report suspicious behavior to professors.",
+      "gmSecrets": "Moxie already encountered a wounded infiltrator and requested discretion from Vermil; keep the private incident hidden unless witnessed."
+    },
+    {
+      "id": "B1-TRANS-01",
+      "phase": "early_campus",
+      "tier": "B",
+      "title": "Transport Cannon Access",
+      "status": "ELIGIBLE",
+      "prerequisites": [],
+      "timeWindow": "Available from Day 1",
+      "publicVisibility": "Astral Transport Cannon operated by Tim; default return tether is 24 hours (variable settings for exams/special runs). Access and fees must be verified in person.",
+      "gmSecrets": "Noah uses it to hunt in the Scorched Acres."
+    },
+    {
+      "id": "B1-TRAIN-01",
+      "phase": "training_arc",
+      "tier": "B",
+      "title": "Pre-Exam Training Window",
+      "status": "CANON_EXPECTED",
+      "prerequisites": [
+        "B1-START-01"
+      ],
+      "timeWindow": "Multi-week span (~3 weeks to exam -> <2 weeks to exam)",
+      "publicVisibility": "Students prepare for the upcoming practical survival exam; rank-restricted library rune dictionaries are in heavy use.",
+      "gmSecrets": "Noah drills Isabel and Todd against Slashers in the Scorched Acres; missing-body thread and Silvertide/Tyler shop clash occur independently unless OC overlaps."
+    },
+    {
+      "id": "B1-EXAM-01",
+      "phase": "practical_exam",
+      "tier": "B",
+      "title": "Practical Survival Exam & Joint Classes",
+      "status": "CANON_EXPECTED",
+      "prerequisites": [
+        "B1-TRAIN-01"
+      ],
+      "timeWindow": "~1 month after Vermil's return (3-hour timed cannon exam)",
+      "publicVisibility": "Proctor Tenfort oversees the 3-hour field exam. Afterward, Vermil and Moxie begin running cooperative/joint sessions; next major survival exam is 4 months away.",
+      "gmSecrets": "Isabel and Todd pass; Lee is invited toward campus under a disguised identity; Body Imbuement demonstrations occur in private/joint lessons."
+    },
+    {
+      "id": "B1-HELL-01",
+      "phase": "late_book_1",
+      "tier": "A",
+      "title": "Hellreaver Defeat & Missing Master Rune",
+      "status": "CANON_EXPECTED",
+      "prerequisites": [
+        "B1-EXAM-01"
+      ],
+      "timeWindow": "Post-exam weeks",
+      "publicVisibility": "Heightened institutional security and faculty inquiries regarding a slain Hellreaver and a missing Master Rune.",
+      "gmSecrets": "Noah defeats the Hellreaver after repeated attempts and privately tests Combustion. Brayden arrives and Linwick family pressure escalates."
+    },
+    {
+      "id": "B1-RANK-01",
+      "phase": "late_book_1",
+      "tier": "A",
+      "title": "Vermil Reaches Rank 2 & Linwick Departure",
+      "status": "CANON_EXPECTED",
+      "prerequisites": [
+        "B1-HELL-01"
+      ],
+      "timeWindow": "Late Book 1",
+      "publicVisibility": "Vermil, Moxie, and their circle prepare to depart Arbitage; counterfeit rune risks surface in regional trade.",
+      "gmSecrets": "Noah first forms Rank 2 Pyroclastic Resonance (Ch. 68, upgraded Ch. 89 on the road). Moxie confronts Noah over Lee's nature after Skinwalker research. Gates Book 2 (B1-BOUNDARY-01)."
+    }
+  ]
+}

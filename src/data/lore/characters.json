@@ -1,0 +1,749 @@
+{
+  "series": "Return of the Runebound Professor",
+  "portraitStyleDirective": "Modern fantasy Webtoon / Manhwa character portrait, clean crisp linework, cel-shaded dramatic lighting, expressive face, waist-up framing, muted dark-slate background, no text.",
+  "characters": [
+    {
+      "id": "npc_noah",
+      "displayName": "Noah Vines (Professor Vermil Linwick)",
+      "publicDisplayName": "Professor Vermil Linwick",
+      "aliases": ["Magus Vermil", "Vermil Linwick", "Spider"],
+      "earliestBook": 1,
+      "species": "Human (Transmigrator)",
+      "affiliation": ["Arbitage Academy", "Linwick Family (adoptive branch)"],
+      "role": "Rank 1 Arbitage Instructor (Book 1) -> High-Rank Runemaster & Leader",
+      "publicRole": "Rank 1 Arbitage Instructor",
+      "rankByBook": {
+        "1": "Rank 1 -> Rank 2 (Ch. 68/89)",
+        "2": "Rank 2 -> Rank 3",
+        "3": "Rank 3",
+        "4": "Rank 4 (Flawless)",
+        "8": "Rank 5",
+        "10": "Rank 5+ (Obsidia, Hollow Symphony)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Inhabits Vermil Linwick's young adult male body; carries a potion gourd at his belt, later a flashgrass pipe and a forearm violin tattoo with 7 connected circles. Exact prose hair/eye color of Vermil's body unverified in extracted wiki text; depicted with dark tousled hair and sharp pragmatic eyes in the Webtoon adaptation.",
+        "webtoonPortraitPrompt": "Sharp-featured young man in slightly rumpled dark Arbitage professor robes with a small gourd at his belt, tired pragmatic eyes with a wry half-smirk, dark tousled hair.",
+        "verificationStatus": "partial_webtoon_confirmed"
+      },
+      "personality": "Dry-humored, pragmatic, fiercely protective of his students, combat pragmatist who treats lives as expendable currency while avoiding unnecessary cruelty.",
+      "voiceNotes": "Speaks like an impatient, grounded Earth music professor reverse-engineering magic on the fly.",
+      "publicKnowledge": "Previously despised as a lazy, corrupt Rank 1 instructor at Arbitage; suddenly blunt, competent, and intensely focused on practical survival after returning from the border woods.",
+      "quarantinedSecrets": [
+        "Book 1: Transmigrated Earth music teacher who waited centuries in the afterlife Line.",
+        "Book 1: Holds stolen divine Master Rune 'Sunder' (from Decras) and resurrects near his poisoned potion gourd.",
+        "Book 1: Defeats Hellreaver Ape for Master Rune 'Combustion'; forms Rank 2 Pyroclastic Resonance.",
+        "Book 2-4: Steals sentient hungry Linwick Grimoire; gains Fragment of Renewal; bonds with magical violin from Moxie.",
+        "Book 6-10: Known as 'Spider' in the Damned Plains; conquers Treadon; reaches Rank 5 (Unstable Pandemonium); erases Father in the Line; obtains Master Rune 'Hollow Symphony' and enters Obsidia."
+      ],
+      "notableRunesOrGear": [
+        "Master Runes: Sunder (B1), Combustion (B1), Fragment of Renewal (B2-3), Hollow Symphony (B9-10)",
+        "Runes: Pyroclastic Resonance (R2), Deafening Thunderstorm (R2), Natural Disaster (R3-4), Crumbling Space / Warped Matter / Empty Proliferation / Consuming Rot / Spatial Deharmonisation / Fractured Reality (R4), Unstable Pandemonium (R5)",
+        "Gear: Respawn Gourd, Vermil's Grimoire, Flashgrass Pipe, Bonded Tattoo Violin, Sentient Linwick Grimoire"
+      ]
+    },
+    {
+      "id": "npc_moxie",
+      "displayName": "Moxie Torrin",
+      "aliases": ["Professor Moxie"],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Arbitage Academy", "House Torrin (Side Branch)"],
+      "role": "Arbitage Professor & Guardian/Tutor to Emily Torrin",
+      "rankByBook": {
+        "1": "Rank 2-3 (unverified exact starting rank)",
+        "3": "Rank 3-4 (breaks free from Evergreen, gains Plant/Flower Domain)",
+        "6": "Rank 4+ (Damned Plains campaign)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Red hair (confirmed side-branch Torrin trait; Noah explicitly notes 'Red hair. Probably a fluffy white coat' in Ch. 911); about a foot shorter than Contessa Torrin; wears green and gray Torrin attire / academy robes.",
+        "webtoonPortraitPrompt": "Poised young female mage professor of modest height, vibrant red hair, sharp analytical gaze, tailored green-and-slate Arbitage faculty coat with faint botanical trim, guarded composed expression.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Disciplined, sharp, guarded, fiercely loyal once trust is earned, exasperated by Noah's suicidal tactics yet deeply devoted to him and Emily.",
+      "voiceNotes": "Measured, observant, dryly sarcastic when annoyed.",
+      "publicKnowledge": "Competent Arbitage faculty member from a side branch of House Torrin, assigned as Emily Torrin's tutor and bodyguard. Initially deeply suspicious of Vermil's sudden change.",
+      "quarantinedSecrets": [
+        "Book 1: Privately encountered a wounded Skinwalker and investigates campus anomalies.",
+        "Book 1-3: Under deadly control of Torrin head Magus Evergreen (expected to be executed rather than retired because she knows too much about Emily).",
+        "Book 3+: Breaks free after Evergreen's death, adds Flower runes to her Vine/Thorn Domain, falls in love with Noah (commissions his bonded violin), and joins him in the Damned Plains."
+      ],
+      "notableRunesOrGear": [
+        "Vine, Thorn, and (Book 3+) Flower Plant Domain runes",
+        "Fast-sprouting combat seeds"
+      ]
+    },
+    {
+      "id": "npc_lee",
+      "displayName": "Lee",
+      "publicDisplayName": "Lee",
+      "aliases": ["Skinwalker", "Teaching Assistant"],
+      "earliestBook": 1,
+      "species": "Demon (Gluttony / Desire)",
+      "affiliation": ["Arbitage Academy (cover)", "Noah's Group"],
+      "role": "Disguised Teaching Assistant & Combat Powerhouse",
+      "publicRole": "Teaching Assistant (Post-Exam)",
+      "rankByBook": {
+        "1": "Rank 3 (debut: 6 Shift + 1 Shadow, flawed)",
+        "2": "Rank 3 (reworked with Umbral Body & Smoldering Warp)",
+        "4": "Rank 4 (Azel-stabilized Demon Rune + Broken Enveloping Dark)",
+        "7": "Rank 4 (Ch. 579: Fragment of Self bitten from Decras)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: Shapeshifter preferring a young female human form with light blue eyes, full lips, thinner eyebrows, soft rounded face, and straight blackish-red hair past her shoulders. Later develops two dark red curled horns and black bat wings, and wields a massive battle axe taller and wider than herself.",
+        "webtoonPortraitPrompt": "Young woman with a soft rounded face, straight blackish-red hair falling past her shoulders, unblinking light blue eyes, full lips, thinner eyebrows, dark practical cloak and leather armor, eerily cheerful poised stillness.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Spirited, curious, relentlessly hungry, cheerful, oblivious to human social norms yet fiercely loyal to Noah and her friends.",
+      "voiceNotes": "Direct, literal, enthusiastic about food and fighting ('Hi! I'm hungry!').",
+      "publicKnowledge": "An eccentric, alarmingly fast combatant who becomes Vermil's teaching assistant after the Book 1 practical exam and teaches Body Imbuement.",
+      "quarantinedSecrets": [
+        "Book 1: Actually a lesser Gluttony demon from the Damned Plains (daughter of Azel) who slipped out during original Vermil's failed summoning ritual; initially mistaken for a Skinwalker.",
+        "Book 1-2: Eats Noah's spare corpses and assassins; smells people's desires.",
+        "Book 3-7: Steals a bound axe from Death; merges her Rank 4 rune with Broken Enveloping Dark; in Ch. 579 consumes all her own runes to bite a divine Rank 4 'Fragment of Self' straight off God Decras."
+      ],
+      "notableRunesOrGear": [
+        "Early: True Shift, Absorption, Shadow -> Umbral Body, Greater Space, Smoldering Warp",
+        "Late: Broken Enveloping Dark + Rank 4 Fragment of Self",
+        "Weapon: Giant Battle Axe (bound, stolen from Death)"
+      ]
+    },
+    {
+      "id": "npc_todd",
+      "displayName": "Todd",
+      "aliases": [],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Arbitage Academy", "Noah's Class"],
+      "role": "Blacklisted Student (Vermil's Class)",
+      "rankByBook": {
+        "1": "Rank 1 (Lesser Fire/Heat -> Greater Fire)",
+        "2": "Rank 2 (Perfect Steam Rune: 4 Fire + 3 Water; Stone armor)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: 'A muscular blond boy'.",
+        "webtoonPortraitPrompt": "Athletic muscular teenage boy with short blond hair, stubborn protective expression, scuffed practical academy training tunic, grounded fighter stance.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Defensive at first, deeply loyal to Isabel and Noah, pragmatic and ruthless when pushed (willing to wait years to execute a vendetta cleanly).",
+      "voiceNotes": "Direct, grounded, no patience for noble arrogance.",
+      "publicKnowledge": "Commoner-treated student dumped into Vermil's neglected class alongside Isabel; shows exceptional natural aptitude for Body Imbuement.",
+      "quarantinedSecrets": [
+        "Book 2: Born to a noble family falsely accused of theft, murdered, and blacklisted so speaking their surname is punishable by death.",
+        "Book 2: Forges a Perfect Rank 2 Steam Rune (4 Fire + 3 Water) and kills Marley during the sabotaged survival exam to save his friends."
+      ],
+      "notableRunesOrGear": [
+        "Heat (R1), Ice (R1), Greater Fire (R1), Stone armor runes, Perfect Steam (R2: 4 Fire + 3 Water)",
+        "Natural Body Imbuement prodigy"
+      ]
+    },
+    {
+      "id": "npc_isabel",
+      "displayName": "Isabel",
+      "aliases": [],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Arbitage Academy", "Noah's Class"],
+      "role": "Blacklisted Student (Vermil's Class)",
+      "rankByBook": {
+        "1": "Rank 1",
+        "2": "Rank 2+"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Exact hair and eye color unverified in extracted wiki text; depicted as a sharp, determined young woman in practical training clothes alongside Todd and Emily.",
+        "webtoonPortraitPrompt": "Determined young female academy student with crisp posture, keen watchful eyes, refined yet practical dark training uniform, guarded resolute expression.",
+        "verificationStatus": "unverified_hair_eyes"
+      },
+      "personality": "Guarded, fiercely intelligent, proud yet deeply pragmatic, deeply loyal to Todd and Noah.",
+      "voiceNotes": "Composed, sharp, skeptical of authority until proven trustworthy.",
+      "publicKnowledge": "Blacklisted student assigned to Vermil's class alongside her close friend Todd; surprisingly well-educated and disciplined.",
+      "quarantinedSecrets": [
+        "Book 2: Survivor of a murdered, blacklisted noble family (same purge as Todd).",
+        "Book 2+: Inherited a coveted Soul Master Rune; Professor Jakob and nobles repeatedly try to assassinate her to steal it.",
+        "Book 6-7: Performs an unrestricted summoning ritual that accidentally pulls Noah back from the Damned Plains."
+      ],
+      "notableRunesOrGear": [
+        "Inherited Soul Master Rune (heavily targeted by nobles and Professor Jakob)"
+      ]
+    },
+    {
+      "id": "npc_emily",
+      "displayName": "Emily Torrin",
+      "aliases": [],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Arbitage Academy", "House Torrin (Main Branch)"],
+      "role": "Main-Branch Torrin Heir & Moxie's Student/Ward",
+      "rankByBook": {
+        "1": "Rank 1-2 (Ice/Water archer)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Confirmed main-branch Torrin silver/white hair (Lee calls her 'silver hair' in Ch. 48; Torrin wiki confirms main branch has silver/white hair).",
+        "webtoonPortraitPrompt": "Graceful noble teenage girl with shimmering silver-white hair, bright earnest eyes, fine silver-trimmed dark-navy Arbitage uniform, holding a crystalline frost bow.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Warm, sheltered, sometimes forgets noble formality, looks up to Moxie as an older sister/role model.",
+      "voiceNotes": "Polite, earnest, occasionally blunt without realizing it.",
+      "publicKnowledge": "Prospective heir of the Torrin main branch studying under Moxie Torrin; joins Vermil and Moxie's cooperative classes with Todd and Isabel.",
+      "quarantinedSecrets": [
+        "Book 1-3: Unaware of House Torrin's ruthless true nature or Evergreen's plans to eventually execute Moxie; devastated upon learning the truth."
+      ],
+      "notableRunesOrGear": [
+        "Greater Ice, Greater Water, Frozen Tree (R2), Frost Creation (R2)",
+        "Ice Archery + Noble Magic Shield"
+      ]
+    },
+    {
+      "id": "npc_tim",
+      "displayName": "Tim",
+      "aliases": [],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Arbitage Academy", "Transport Cannon"],
+      "role": "Transport Cannon Operator",
+      "rankByBook": {
+        "1": "Crippled Rank 2",
+        "8": "Fixed Rank 2+ (repaired by Noah)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: 'An old man with white beard'.",
+        "webtoonPortraitPrompt": "Warm, weathered older technician-mage with a full white beard, crinkled kind eyes, heavy canvas gloves and utility apron beside brass arcane gauges.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Cheerful, kind, deeply loyal, unintimidated even by Rank 6 noble heads.",
+      "voiceNotes": "Matter-of-fact, grandfatherly, safety-conscious.",
+      "publicKnowledge": "Friendly older mage who runs Arbitage's Astral Transport Cannon and has encyclopedic mastery of spatial coordinates despite weak personal combat power.",
+      "quarantinedSecrets": [
+        "Book 1+: Old friend of Linwick Family Head Jalen Linwick (Tim scolded Jalen 40 years ago, earning Jalen's lasting respect).",
+        "Book 8: Noah rewards Tim's steadfast loyalty by repairing his crippled runes (Greater Earth, Greater Wind, etc.)."
+      ],
+      "notableRunesOrGear": [
+        "Greater Earth, Greater Wind, Spatial coordinate calibration expertise"
+      ]
+    },
+    {
+      "id": "npc_silvertide",
+      "displayName": "Professor Silvertide",
+      "aliases": ["Magus Silvertide"],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Arbitage Academy"],
+      "role": "Senior Arbitage Professor",
+      "rankByBook": {
+        "1": "Rank 5 (approximate — defeated by Wizen alongside Neir in Book 5)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Exact hair/eye color unverified in extracted wiki text; formidable veteran Arbitage faculty member.",
+        "webtoonPortraitPrompt": "Imposing veteran academy professor with silver-streaked hair, sharp unimpressed gaze, pristine high-collared Arbitage faculty coat, fearless composed stance.",
+        "verificationStatus": "unverified_hair_eyes"
+      },
+      "personality": "Pragmatic, fearless under threats, bluntly indifferent to academy bureaucracy ('Because I don't care about Arbitage'), trustworthy once aligned.",
+      "voiceNotes": "Cool, clipped, unflappable.",
+      "publicKnowledge": "Formidable senior Arbitage professor who initially clashes with Vermil's reputation.",
+      "quarantinedSecrets": [
+        "Book 3+: Becomes one of the very few people Noah genuinely trusts and steps in as a substitute teacher for Noah's students during Noah's absence in the Damned Plains.",
+        "Book 5: Defeated alongside Enforcer Neir when Rank 6/7-level Wizen raids Arbitage."
+      ],
+      "notableRunesOrGear": ["High-rank combat runes (specific names unverified)"]
+    },
+    {
+      "id": "npc_brayden",
+      "displayName": "Brayden Linwick",
+      "aliases": [],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Linwick Family (Father's Branch)", "Arbitage (visitor)"],
+      "role": "Rank 4 Linwick Enforcer & Vermil's Adoptive Brother",
+      "rankByBook": {
+        "1": "Rank 4 (Space Domain)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: 'A mountain of muscle, very tall and very strong, his footfalls compared to an elephant's.'",
+        "webtoonPortraitPrompt": "Towering, massively muscular young man in tailored dark Linwick enforcer coat, blunt honest face, heavy commanding presence.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Terrible liar, fiercely protective of his adoptive 'brother' Vermil, conflicted about serving Father.",
+      "voiceNotes": "Blunt, deep, straightforward.",
+      "publicKnowledge": "Imposing Rank 4 Linwick enforcer who visits Arbitage to check on Vermil.",
+      "quarantinedSecrets": [
+        "Book 1-2: Adoptive son of Father alongside Vermil and Janice; tried to protect Vermil when he suspected Father sent Vermil to die.",
+        "Book 2+: Knows Noah inhabits Vermil's body (unsure of Vermil's soul), still becomes a trusted ally and gives Lee a Greater Space rune."
+      ],
+      "notableRunesOrGear": ["Rank 4 Space Rune & Personal Spatial Domain"]
+    },
+    {
+      "id": "npc_karina",
+      "displayName": "Karina Linwick",
+      "aliases": [],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Linwick Family"],
+      "role": "Linwick Noble & Vermil's Arranged Fiancée",
+      "rankByBook": {
+        "1": "Rank 2-3 (unverified exact)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Exact appearance unverified in extracted wiki text.",
+        "webtoonPortraitPrompt": "Sharp-featured noble young woman in refined dark-emerald and silver Linwick attire, guarded nervous eyes.",
+        "verificationStatus": "unverified_hair_eyes"
+      },
+      "personality": "Ambitious, proud, deeply terrified of Noah after mistaking him for a terrifying monster wearing Vermil's face.",
+      "voiceNotes": "Formal, tense, desperate to avoid crossing Noah.",
+      "publicKnowledge": "Linwick family noble betrothed to Vermil in an arranged political marriage.",
+      "quarantinedSecrets": [
+        "Book 1: Gifted the poisoned healing potion gourd that killed original Vermil.",
+        "Book 2+: Forced into a Rune Oath by Noah guaranteeing he will kill her if she fails to protect Todd and Isabel."
+      ],
+      "notableRunesOrGear": ["Linwick noble runes (unverified specifics)"]
+    },
+    {
+      "id": "npc_father",
+      "displayName": "Father",
+      "aliases": ["Linwick Branch Leader"],
+      "earliestBook": 2,
+      "species": "Unknown (impostor wearing dead branch leader's identity)",
+      "affiliation": ["Linwick Family (Branch Leader)"],
+      "role": "Major Series Antagonist (Books 2-9)",
+      "rankByBook": {
+        "2": "Rank 6",
+        "9": "Rank 6+ (wielding the Long Night; killed & erased)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: 'Didn't look a day over forty, his face was tanned from the sun and his clothes weren't much nicer than what Noah wore.'",
+        "webtoonPortraitPrompt": "Sun-tanned man appearing around forty in deceptively plain dark travel clothes, utterly flat calculating eyes, unsettlingly rehearsed calm expression.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Cold, sociopathic, purely transactional—every smile is fake; treats adoptive children as disposable tools.",
+      "voiceNotes": "Smooth, eerily calm, utterly devoid of genuine warmth.",
+      "publicKnowledge": "Head of Vermil's branch of the Linwick Family; politically ambitious.",
+      "quarantinedSecrets": [
+        "Book 2: According to the Record of the Deceased in the Linwick catacombs, the real Father is dead and this entity's true identity is unknown.",
+        "Book 2: Deliberately sent Vermil to summon a demon expecting Vermil to die; rivals with Evergreen and Wizen.",
+        "Book 8-9: Triggers the war for the Arbalest Empire and seizes the Bastion weapon 'the Long Night'; ultimately killed by Jalen/Noah and permanently erased inside Noah's memories of the Line."
+      ],
+      "notableRunesOrGear": ["Unknown Rank 6 Runes", "The Long Night (Book 9)"]
+    },
+    {
+      "id": "npc_jalen",
+      "displayName": "Jalen Linwick",
+      "aliases": ["Head of the Linwick Family"],
+      "earliestBook": 4,
+      "species": "Human",
+      "affiliation": ["Linwick Family (Head)"],
+      "role": "Linwick Patriarch & Eccentric Peak Rank 6/7 Powerhouse",
+      "rankByBook": {
+        "4": "Peak Rank 6 (7 full near-perfect Rank 6 Space runes)",
+        "9": "Ascends to Rank 7 during battle with Father"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: 'The appearance of a fairly ordinary middle-aged man.'",
+        "webtoonPortraitPrompt": "Unassuming ordinary middle-aged man in casual rumpled noble attire, dangerously bored amused eyes, relaxed chaotic posture.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Centuries old and bored to death; views most mages as replaceable game pieces, loves chaotic pranks and darts, respects anyone bold enough not to grovel.",
+      "voiceNotes": "Playful, blasé, casually terrifying.",
+      "publicKnowledge": "Reclusive, centuries-old patriarch of House Linwick who disappears for decades at a time.",
+      "quarantinedSecrets": [
+        "Book 4+: Sends assassins to test Noah, becomes entertained by him, plays darts with him, and helps Noah's students.",
+        "Book 9: Advances to Rank 7 in his fight against Father specifically to trigger Garina's Rank 7 intervention."
+      ],
+      "notableRunesOrGear": ["7 Near-Perfect Rank 6 Space Runes -> Rank 7 Ascension"]
+    },
+    {
+      "id": "npc_revin",
+      "displayName": "Professor Revin",
+      "aliases": ["Rezin (alternate fan spelling)"],
+      "earliestBook": 2,
+      "species": "Human / Former Divine Disciple",
+      "affiliation": ["Arbitage Academy", "Decras (former disciple)"],
+      "role": "Eccentric Arbitage Professor & James's Godfather",
+      "rankByBook": {
+        "2": "Poses as Rank 3 (true power vastly higher despite crippling)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "TV Tropes verified: Habitually carries a scythe for dramatic poses; stealth manifests as a dark blob.",
+        "webtoonPortraitPrompt": "Eccentric cloaked professor leaning dramatically on a tall curved scythe, theatrical half-mad grin, shadowy aura.",
+        "verificationStatus": "partial_verified"
+      },
+      "personality": "Chaotic, petty, loves dramatic entrances, runs brutal 'accidental' Training from Hell that genuinely sharpens his godson James.",
+      "voiceNotes": "Theatrical, cryptic, casually menacing.",
+      "publicKnowledge": "Seemingly incompetent Rank 3 Arbitage teacher obsessed with posing with a scythe.",
+      "quarantinedSecrets": [
+        "Book 3+: Formerly the strongest disciple of Rogue God Decras; stole part of Decras's power and became half-insane and crippled."
+      ],
+      "notableRunesOrGear": ["Dramatic Scythe", "Stealth / Decras-tainted power"]
+    },
+    {
+      "id": "npc_contessa",
+      "displayName": "Contessa Torrin",
+      "aliases": [],
+      "earliestBook": 2,
+      "species": "Human",
+      "affiliation": ["House Torrin (Side Branch)", "Magus Evergreen"],
+      "role": "Evergreen's Messenger to Moxie",
+      "rankByBook": {
+        "2": "Rank 2"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: 'A foot taller than Moxie, she also wore green and gray clothing', long vibrant red hair, pretty face, green eyes.",
+        "webtoonPortraitPrompt": "Tall striking young woman with long vibrant red hair and green eyes, wearing tailored green-and-gray Torrin noble robes, haughty expression.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Haughty bully toward weaker mages, instantly docile and terrified when confronted by anyone who doesn't fear Evergreen.",
+      "voiceNotes": "Condescending until rattled, then meek and exhausted.",
+      "publicKnowledge": "Side-branch Torrin messenger delivering family directives to Moxie.",
+      "quarantinedSecrets": [
+        "Book 2-3: Noah beats her nearly to death after she slaps Moxie and convinces her he is a demon with a cursed link to her."
+      ],
+      "notableRunesOrGear": ["Unknown Rank 2 Plant Rune"]
+    },
+    {
+      "id": "npc_evergreen",
+      "displayName": "Magus Evergreen",
+      "aliases": ["Torrin Family Head"],
+      "earliestBook": 3,
+      "species": "Human",
+      "affiliation": ["House Torrin (Head)"],
+      "role": "Ruthless Matriarch of House Torrin",
+      "rankByBook": {
+        "3": "Rank 5-6 (killed in Book 3)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wields a masterwork Magic Staff (the Torrins cut off crafter Arnold's hands after he finished it); exact facial features unverified.",
+        "webtoonPortraitPrompt": "Severe aristocratic matriarch gripping an ornate gnarled botanical staff, cold ruthless eyes, emerald-and-silver Torrin regalia.",
+        "verificationStatus": "unverified_hair_eyes"
+      },
+      "personality": "Cruel, controlling, paranoid, ruthless toward side branches and artisans.",
+      "voiceNotes": "Imperious, cold, uncompromising.",
+      "publicKnowledge": "Powerful head of House Torrin, one of the Four Great Families of the Arbalest Empire.",
+      "quarantinedSecrets": [
+        "Book 3: Secretly struck a deal with Wizen for power; assassinated via Noah, Moxie, and Lee's plot; Wizen later harvests her essence for his puppets."
+      ],
+      "notableRunesOrGear": ["Masterwork Torrin Staff", "High-rank Plant runes"]
+    },
+    {
+      "id": "npc_wizen",
+      "displayName": "Wizen",
+      "aliases": ["The Lifeweaver", "The Woven Man"],
+      "earliestBook": 5,
+      "species": "Human",
+      "affiliation": ["Criminal Syndicate (Gang Lord)", "Rival to Father"],
+      "role": "Major Antagonist (Books 5-7)",
+      "rankByBook": {
+        "5": "Rank 6 (fights on par with Rank 7 via Weave)",
+        "7": "Deceased (sacrifices self for Sticky in the Line)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: 'Wizen has pale blue eyes'; older cunning mage.",
+        "webtoonPortraitPrompt": "Cunning older mage with piercing pale blue eyes, weathered resolute face, dark woven-thread coat glowing faintly with arcane strands.",
+        "verificationStatus": "partial_verified"
+      },
+      "personality": "Brilliant, ruthless, obsessed with reviving his deceased daughter Bella from the Line, yet retains deep buried tenderness (caring for Barb and sacrificing himself for Sticky).",
+      "voiceNotes": "Measured, quietly formidable, weary.",
+      "publicKnowledge": "Shadowy criminal lord and mind-mage feared across the empire's underworld.",
+      "quarantinedSecrets": [
+        "Book 5-7: Holds Master Rune 'Weave' (counterpart to Sunder, stolen from Decras); controls people as plant-filled puppets; steals Arbitage's Transport Cannon Key to reach Sievan and the Line; dies in Book 7 saving Rank 0 demon girl Sticky."
+      ],
+      "notableRunesOrGear": ["Master Rune: Weave", "Stolen Transport Cannon Key", "Plant/Mind Puppetry"]
+    },
+    {
+      "id": "npc_azel",
+      "displayName": "Azel",
+      "aliases": [],
+      "earliestBook": 1,
+      "gmOnlyInPublicMode": true,
+      "species": "Demon",
+      "affiliation": ["Damned Plains", "Lee's Father"],
+      "role": "Demon Trapped in Noah's Soul (Books 1-4)",
+      "rankByBook": {
+        "1": "Shattered soul inside Noah",
+        "3": "Mortal form restored",
+        "4": "Deceased (dies protecting Lee from an Inquisitor)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Exact physical appearance unverified in extracted wiki text.",
+        "webtoonPortraitPrompt": "Sly predatory demonic figure with sharp knowing eyes and shadowy curling wisps, half-amused half-menacing grin.",
+        "verificationStatus": "unverified_hair_eyes"
+      },
+      "personality": "Manipulative, sharp-tongued, pragmatic once forced into a truce with Noah, surprisingly protective of his daughter Lee in the end.",
+      "voiceNotes": "Mocking, incisive, amused.",
+      "publicKnowledge": "Completely unknown to the public.",
+      "quarantinedSecrets": [
+        "Book 1-2: The demon original Vermil failed to bind; Sunder shredded his soul and fused fragments into Noah, allowing Azel to nudge Noah's anger.",
+        "Book 3-4: Regains mortal body, helps stabilize Lee's Rank 4 rune, and dies defending Lee from a Church Inquisitor."
+      ],
+      "notableRunesOrGear": ["Demon Runes (gives one to Lee)"]
+    },
+    {
+      "id": "npc_yoku",
+      "displayName": "Yoku (Yoru)",
+      "aliases": ["Yoru", "The Rising Moon"],
+      "earliestBook": 6,
+      "species": "Archdemon",
+      "affiliation": ["Treadon", "Noah's Camp"],
+      "role": "Prophecy Archdemon & Ally (Books 6+)",
+      "rankByBook": {
+        "6": "Rank 6 (5× Silver Moonlight + Moonlight Prophecy Master Rune)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: Child-sized female demon with flowing silver hair pooling like a glistening lake, haunting striking features like a corpse prepared for a funeral, two pale blue eyes flat as a windless sea, no horns.",
+        "webtoonPortraitPrompt": "Small child-sized girl with endlessly flowing glistening silver hair, haunting porcelain corpse-still features, flat pale blue eyes with no horns, eerie serene poise.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Hyper-logical, probability-driven, terrified of the unknown, traumatized by accidentally turning her family into living corpses; learns emotions from Violet and Noah's camp.",
+      "voiceNotes": "Quiet, clinical, literal.",
+      "publicKnowledge": "Unknown in the mortal Arbalest Empire; feared Archdemon in Treadon.",
+      "quarantinedSecrets": [
+        "Book 6+: Her Moonlight Prophecy Master Rune shows her that allying with 'Spider' (Noah) is her only path to defeating Belkus; trying to mind-crush Noah backfires because his millennia in the Line overwhelm her prophecy rune."
+      ],
+      "notableRunesOrGear": ["Silver Moonlight (Rank 6 ×5)", "Master Rune: Moonlight Prophecy"]
+    },
+    {
+      "id": "npc_sievan",
+      "displayName": "Sievan",
+      "aliases": ["Lord of Death"],
+      "earliestBook": 7,
+      "species": "Archdemon (Firstborn Demon)",
+      "affiliation": ["Damned Plains", "Decras (creator)"],
+      "role": "Legendary Rank 8 Archdemon of Death",
+      "rankByBook": {
+        "7": "Rank 8 (near godhood, unable to ascend)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: Plain man in a plain gray suit, average nose, thin lips, pale skin, dusty brown hair, medium build, and NO irises—two completely empty milky white orbs.",
+        "webtoonPortraitPrompt": "Utterly plain man in a plain gray suit with dusty brown hair and pale skin, staring forward with two unsettlingly empty milky-white eyes lacking irises.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Weary, detached, longs for release because he can never transcend being a living rune of Decras.",
+      "voiceNotes": "Flat, hollow, eerily polite.",
+      "publicKnowledge": "Mythic terror even inside the Damned Plains; unknown to low-rank mortals.",
+      "quarantinedSecrets": [
+        "Book 7: Decras's firstborn creation and greatest failure; holds open the gate to the Line for Wizen hoping Wizen will kill him."
+      ],
+      "notableRunesOrGear": ["Rank 8 Death Authority"]
+    },
+    {
+      "id": "npc_zath",
+      "displayName": "Zath",
+      "aliases": [],
+      "earliestBook": 7,
+      "species": "Demon",
+      "affiliation": ["Sievan's Court"],
+      "role": "Rank 7 Demon & Sievan's Closest Aide",
+      "rankByBook": {
+        "7": "Rank 7"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: Twice as tall as Noah, gray-skinned, spined black full armor and helm with glowing purple visor slit; unmasked: handsome with high cheekbones, deep green eyes, long black ponytail.",
+        "webtoonPortraitPrompt": "Towering gray-skinned demon warrior with high cheekbones, deep green eyes, long black ponytail, clad in spined black plate armor.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Disciplined, loyal to Sievan, imposing.",
+      "voiceNotes": "Resonant, formal, commanding.",
+      "publicKnowledge": "Unknown in Arbalest.",
+      "quarantinedSecrets": ["Book 7: Serves directly at Sievan's side in the Damned Plains."],
+      "notableRunesOrGear": ["Spined Black Armor", "Rank 7 Demon Runes"]
+    },
+    {
+      "id": "npc_garina",
+      "displayName": "Garina",
+      "aliases": [],
+      "earliestBook": 4,
+      "species": "Human / Divine Disciple",
+      "affiliation": ["Decras (Disciple)", "Arbalest Rank 7 Enforcer"],
+      "role": "Enforcer of the Arbalest Empire Rank 7 Exile Law",
+      "rankByBook": {
+        "4": "Rank 7+ (far above Rank 6)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Exact appearance unverified in extracted wiki text.",
+        "webtoonPortraitPrompt": "Casually lethal high-rank woman with sharp amused eyes and dark travel coat, exuding effortless sovereign pressure.",
+        "verificationStatus": "unverified_hair_eyes"
+      },
+      "personality": "Blunt, irreverent, utterly fearless, enjoys mocking freshly minted Rank 7s who think they rule Arbalest; grows fond of Bishop Ferdinand over sandwiches.",
+      "voiceNotes": "Dry, casual, casually threatening.",
+      "publicKnowledge": "Unknown to Rank 1–6 mages until someone breaks through to Rank 7 inside the Arbalest Empire.",
+      "quarantinedSecrets": [
+        "Book 4+: One of Decras's strongest disciples; enforces the cosmic rule keeping the Arbalest Empire as a 'test bed' by forcing every new Rank 7 (like Alister) to leave immediately."
+      ],
+      "notableRunesOrGear": ["Rank 7+ Sovereign Runes"]
+    },
+    {
+      "id": "npc_ferdinand",
+      "displayName": "Bishop Ferdinand",
+      "aliases": [],
+      "earliestBook": 4,
+      "species": "Human",
+      "affiliation": ["Church of Repose (Renewal)"],
+      "role": "Peak Rank 6 Bishop Seeking Noah",
+      "rankByBook": {
+        "4": "Peak Rank 6"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Exact appearance unverified in extracted wiki text.",
+        "webtoonPortraitPrompt": "Composed middle-aged bishop in crisp silver-trimmed Church of Repose vestments, observant patient eyes.",
+        "verificationStatus": "unverified_hair_eyes"
+      },
+      "personality": "Measured, dutiful, surprisingly amiable (bonds with Garina by sharing his sandwich).",
+      "voiceNotes": "Polite, measured, devout yet practical.",
+      "publicKnowledge": "High-ranking clergyman of the Church of Repose.",
+      "quarantinedSecrets": [
+        "Book 4+: Tasked by Renewal's church to track down Noah in Arbalest; shadowed constantly by Garina."
+      ],
+      "notableRunesOrGear": ["Peak Rank 6 Runes"]
+    },
+    {
+      "id": "npc_neir",
+      "displayName": "Neir",
+      "aliases": [],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Arbitage Academy", "Enforcers"],
+      "role": "Rank 5 Arbitage Enforcer",
+      "rankByBook": {
+        "1": "Rank 5"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Exact appearance unverified in extracted wiki text.",
+        "webtoonPortraitPrompt": "Stern veteran male enforcer in structured charcoal Arbitage security coat, alert watchful gaze.",
+        "verificationStatus": "unverified_hair_eyes"
+      },
+      "personality": "Dutiful, investigative, serious.",
+      "voiceNotes": "Crisp, procedural.",
+      "publicKnowledge": "Senior Rank 5 Enforcer stationed at Arbitage who investigates major monster/security incidents.",
+      "quarantinedSecrets": [
+        "Book 1: Investigates the Hellreaver Ape incident.",
+        "Book 5: Joins the raid on Wizen's base to recover the Transport Cannon Key and is defeated by Wizen."
+      ],
+      "notableRunesOrGear": ["Rank 5 Enforcer Runes"]
+    },
+    {
+      "id": "npc_gavin",
+      "displayName": "Gavin",
+      "aliases": [],
+      "earliestBook": 2,
+      "species": "Human",
+      "affiliation": ["Arbalest Empire Military"],
+      "role": "Armored Imperial Soldier (Partner of Jess)",
+      "rankByBook": {
+        "2": "Mid-Rank Imperial Soldier (exact rank unverified)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: Under thirty, heavily armored in humming battered plate emitting white and gold smoke, wielding a huge hammer (convertible to javelin).",
+        "webtoonPortraitPrompt": "Young imperial soldier under thirty lifting his visor from battered white-and-gold rune-imbued plate armor, holding a massive energy-humming warhammer.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Earnest, brave, easily teased by his imbuement partner Jess.",
+      "voiceNotes": "Sincere, soldierly.",
+      "publicKnowledge": "Arbalest Empire soldier patrolling roads against monsters like Root Fiends.",
+      "quarantinedSecrets": [
+        "Book 2: Crosses paths with Noah's group while fighting Root Fiends on the road to the Linwick Estate."
+      ],
+      "notableRunesOrGear": [
+        "Imbued Hammer/Javelin (Shockwave, Electricity, Explosion, Piercing)",
+        "Imbued Armor (Flight, Energy, Metal Control, Shield mode)"
+      ]
+    },
+    {
+      "id": "npc_james",
+      "displayName": "James",
+      "aliases": [],
+      "earliestBook": 1,
+      "species": "Human",
+      "affiliation": ["Arbitage Academy", "Revin's Student"],
+      "role": "Arbitage Student & Revin's Godson",
+      "rankByBook": {
+        "1": "Rank 1-2"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: Black hair and 'square – but not unattractive – features'.",
+        "webtoonPortraitPrompt": "Young male academy student with black hair and square resolute features, slightly frazzled eyes from surviving Revin's brutal training, worn academy uniform.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Long-suffering, resilient, deeply exasperated by Revin's 'accidental' lethal training.",
+      "voiceNotes": "Tense, earnest, surprisingly battle-hardened.",
+      "publicKnowledge": "Arbitage student studying under Professor Revin.",
+      "quarantinedSecrets": [
+        "Book 2+: Revin's godson; secretly forged into an elite endurance fighter through Revin's terrifying drills."
+      ],
+      "notableRunesOrGear": ["Light Rune", "Wind Rune"]
+    },
+    {
+      "id": "npc_renewal",
+      "displayName": "Renewal",
+      "aliases": ["Former Goddess of Reincarnation"],
+      "earliestBook": 1,
+      "species": "God (Rank 10, Rogue)",
+      "affiliation": ["Gods", "Rogue Gods", "Church of Repose"],
+      "role": "Rank 10 Goddess Responsible for Noah's Reincarnation",
+      "publicRole": "Goddess of the Church of Repose",
+      "rankByBook": {
+        "1": "Rank 10 (stripped of office later by Judgement)"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: Towering tall woman beside a glimmering silver lake, clad in flowing silk streamers, unnervingly and terrifyingly perfect.",
+        "webtoonPortraitPrompt": "Towering divine woman draped in luminous flowing silver-white silk streamers, ethereal terrifying perfection, standing before shimmering silver water.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Initially furious at Noah stealing power, later amused and voyeuristic—eating chocolates with Decras while watching Noah's chaos.",
+      "voiceNotes": "Resonant, amused, cosmically detached.",
+      "publicKnowledge": "Worshipped by the Church of Repose as the Goddess of Renewal and Reincarnation.",
+      "quarantinedSecrets": [
+        "Book 1+: Rank 10 creative fighter controlling Reincarnation, Memory Wipe, Soul Healing, and passive Rot.",
+        "Book 2+: Created 'Mascot' (the red-horned teleporting cat) as an avatar to find Noah, though Mascot bonded with Noah instead.",
+        "Book 7: Stripped of her office and attacked by Rank 11 High God Judgement after failing to stop Wizen from breaching the Line; saved by Decras and joins the Fallen/Rogue Gods."
+      ],
+      "notableRunesOrGear": ["Rank 10 Reincarnation / Soul Healing / Rot Authority", "Fragment of Renewal (leaked to Noah)"]
+    },
+    {
+      "id": "npc_decras",
+      "displayName": "Decras",
+      "aliases": ["Creator of Demons"],
+      "earliestBook": 1,
+      "gmOnlyInPublicMode": true,
+      "species": "God (Rank 10, Rogue)",
+      "affiliation": ["Rogue Gods", "Apostles"],
+      "role": "Rogue God & Creator of the Demon Race",
+      "rankByBook": {
+        "1": "Rank 10"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: Originally appears as bubbling black goop coalescing into the form of a man; bleeds black liquid when injured.",
+        "webtoonPortraitPrompt": "Tall sinister male silhouette formed from glossy swirling black liquid and dark wisps, piercing amused eyes, cosmic shadows.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Playfully ruthless, curious, strangely indulgent (even amused when Lee shamelessly bites a piece of his divine rune off him in Ch. 579).",
+      "voiceNotes": "Smooth, mocking, ancient.",
+      "publicKnowledge": "Unknown to ordinary mortals; revered/feared at the highest cosmic tiers.",
+      "quarantinedSecrets": [
+        "Book 1: Attacked Renewal in Ch. 1; Noah stole Sunder from him, and Wizen stole Weave from him.",
+        "Book 6-8: Created all Demons as living fragments of himself (considering Sievan his greatest failure until Sticky & Lee self-define).",
+        "Book 7: Fought and incapacitated Rank 11 High God Judgement to rescue Renewal."
+      ],
+      "notableRunesOrGear": ["Darkness Lances", "Origin of Sunder & Weave"]
+    },
+    {
+      "id": "npc_judgement",
+      "displayName": "Judgement",
+      "aliases": ["Justice (alternate mention)"],
+      "earliestBook": 7,
+      "species": "High God (Rank 11)",
+      "affiliation": ["High Gods", "The Order"],
+      "role": "Rank 11 High God Ruling Renewal's Sector of the Universe",
+      "rankByBook": {
+        "7": "Rank 11"
+      },
+      "appearance": {
+        "verifiedTextDetails": "Wiki verified: Woman clad in a dress of stars with coiling galaxies and shimmering starlight; face constantly shifts across a thousand overlaid faces into pure starlight.",
+        "webtoonPortraitPrompt": "Cosmic goddess draped in a living dress of coiling galaxies and starlight, shifting ethereal silhouette radiating planetary gravity.",
+        "verificationStatus": "verified"
+      },
+      "personality": "Arrogant, rigid, unforgiving enforcer of cosmic Order.",
+      "voiceNotes": "Overwhelming, cold, absolute.",
+      "publicKnowledge": "Completely unknown to mortals.",
+      "quarantinedSecrets": [
+        "Book 7: Stripped Renewal of her divine office and tried to execute her over Wizen's breach of the Line; incapacitated by Decras."
+      ],
+      "notableRunesOrGear": ["Rank 11 Cosmic Order Authority"]
+    }
+  ]
+}

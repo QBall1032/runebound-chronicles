@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "campaignId": "runebound-maverick-001",
+    "currentBook": 1,
+    "turn": 0,
+    "clock": {
+      "day": 1,
+      "weekday": "Monday",
+      "hour": 7,
+      "minute": 45
+    },
+    "phase": "academy",
+    "locationId": "arbitage_host_dorm",
+    "activeSpeakerNpcId": null
+  },
+  "player": {
+    "earthName": "Maverick Ross",
+    "discoveredHostName": null,
+    "earthBackground": "Normal college business major and gamer; practical negotiator with gamer tactical instincts.",
+    "academicTrack": "General Track (Middle-of-the-Pack)",
+    "studentPlanActive": true,
+    "physicalProfile": {
+      "height": "7'2\"",
+      "build": "lanky",
+      "earthReference": "5'11\", red hair, medium build, college-age",
+      "activeTraits": [
+        "proprioception_shock",
+        "long_reach"
+      ]
+    },
+    "origin": "transmigrator_unknown_cause",
+    "niche": "border_runner",
+    "mortal": true,
+    "hp": 94,
+    "maxHp": 100,
+    "soulEnergy": 80,
+    "maxSoulEnergy": 80,
+    "soulStability": 92,
+    "scaffoldingDamage": 0,
+    "highestSoulRank": 1,
+    "keystoneRuneId": null,
+    "soulSpace": [
+      {
+        "id": "rune_fire_01",
+        "name": "Fire",
+        "rank": 1,
+        "perfection": 100,
+        "alignments": [
+          "Fire"
+        ],
+        "isKeystone": false,
+        "badge": "Flawless"
+      },
+      {
+        "id": "rune_wind_01",
+        "name": "Wind",
+        "rank": 1,
+        "perfection": 100,
+        "alignments": [
+          "Wind"
+        ],
+        "isKeystone": false,
+        "badge": "Flawless"
+      },
+      {
+        "id": "rune_lightning_01",
+        "name": "Lightning",
+        "rank": 1,
+        "perfection": 100,
+        "alignments": [
+          "Lightning"
+        ],
+        "isKeystone": false,
+        "badge": "Flawless"
+      },
+      {
+        "id": "rune_stone_01",
+        "name": "Stone",
+        "rank": 1,
+        "perfection": 100,
+        "alignments": [
+          "Stone"
+        ],
+        "isKeystone": false,
+        "badge": "Flawless"
+      }
+    ],
+    "currency": {
+      "gold": 0,
+      "silver": 1,
+      "copper": 8
+    },
+    "inventory": {
+      "catchpaper": 2,
+      "unattunedRunes": [],
+      "items": [
+        "worn_courier_satchel",
+        "initialed_errand_ledger",
+        "cracked_brass_token"
+      ]
+    },
+    "timetable": [
+      {
+        "id": "sched_korr_theory",
+        "title": "Foundational Rune Stability (General Track)",
+        "weekdays": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "startHour": 9,
+        "startMinute": 0,
+        "durationMinutes": 90,
+        "locationId": "general_lecture_hall",
+        "instructorOrContact": "npc_korr",
+        "mandatory": true
+      },
+      {
+        "id": "sched_open_yard",
+        "title": "Open Courtyard Casting & Conditioning",
+        "weekdays": [
+          "Monday",
+          "Tuesday",
+          "Thursday"
+        ],
+        "startHour": 14,
+        "startMinute": 0,
+        "durationMinutes": 90,
+        "locationId": "arbitage_courtyard",
+        "mandatory": false
+      },
+      {
+        "id": "sched_courier_window",
+        "title": "Border Runner Courier Pickup Window",
+        "weekdays": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "startHour": 16,
+        "startMinute": 30,
+        "durationMinutes": 60,
+        "locationId": "campus_market",
+        "instructorOrContact": "npc_gideon",
+        "mandatory": false
+      }
+    ]
+  },
+  "encounter": {
+    "active": false,
+    "exchangeCount": 0,
+    "traits": []
+  },
+  "investigationBoard": {
+    "pins": [],
+    "playerNotes": ""
+  },
+  "relationships": {},
+  "portraitCache": {},
+  "chronicle": [],
+  "storyMemory": {
+    "chapters": [],
+    "activeChapterNumber": 1,
+    "activeChapterStartTurn": 1,
+    "lastSummarizedTurn": 0,
+    "rollingSynopsis": "",
+    "persistentFacts": []
+  },
+  "gmState": {
+    "ironman": {
+      "status": "ALIVE",
+      "deathCount": 0,
+      "afterlifeSealed": true,
+      "afterlifePayload": null,
+      "afterlifeDebts": []
+    },
+    "hostMystery": {
+      "sealed": true,
+      "generatedOnTurnZero": false,
+      "trueHostName": "Callum Vance",
+      "hiddenPayload": null
+    },
+    "canonCursor": "B1-START-01",
+    "lockedAnchors": [],
+    "rippleFlags": [],
+    "divergenceDetected": false
+  }
+}
